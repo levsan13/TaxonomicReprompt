@@ -1,0 +1,59 @@
+# Ambiente conda "tencent_Hunyuan": HunyuanImage-2.1 (Results/*/hunyuan2.1_*.py,
+# rodados pelo Results/compiler_all_.sh e pelo Results/compiler_restante.sh).
+#
+# Base: https://huggingface.co/tencent/HunyuanImage-2.1 e o requirements.txt de
+# https://github.com/Tencent-Hunyuan/HunyuanImage-2.1, com duas diferenças:
+#   - torch 2.8.0 das wheels CUDA 12.8 (cu128), com torchvision/torchaudio da
+#     mesma série, no lugar de torchvision==0.21.0 / torchaudio==2.6.0 (torch
+#     2.6): a RTX Pro 6000 Blackwell precisa de CUDA 12.8, que começa no torch 2.7;
+#   - python-dotenv, que os scripts do projeto usam para ler o HF_TOKEN.
+#
+# O flash-attn (v2, obrigatório: o pipeline importa flash_attn sem alternativa)
+# precisa do torch já instalado, então fica fora deste arquivo. Depois de criar
+# o ambiente:
+#   conda activate tencent_Hunyuan
+#   pip install flash-attn==2.8.3 --no-build-isolation
+# O upstream pede 2.7.3, que só tem wheel pronta até o torch 2.6 e aqui seria
+# compilado; a 2.8.3 tem wheel para torch 2.8 / Python 3.10. O install_envs.sh
+# faz esse passo.
+#
+# O código do pipeline não é um pacote pip: é o checkout do repositório no
+# GitHub, que as filas ligam em cada braço como HunyuanImage/ (HY_DIR), com os
+# checkpoints em HunyuanImage/ckpts (ver checkpoints-download.md no Hugging Face
+# e bash install_envs.sh --hunyuan-modelo).
+#
+# Criar:  conda env create -f environment-tencent_Hunyuan.yml   (ou bash install_envs.sh)
+# Usar:   conda activate tencent_Hunyuan
+
+name: tencent_Hunyuan
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - git
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.8.0
+    - torchvision==0.23.0
+    - torchaudio==2.8.0
+    # requirements.txt do HunyuanImage-2.1
+    - tqdm==4.67.1
+    - einops==0.8.0
+    - loguru==0.7.3
+    - numpy==1.26.4
+    - pillow==11.3.0
+    - omegaconf>=2.3.0
+    - diffusers>=0.32.0
+    - safetensors==0.4.5
+    - qwen-vl-utils==0.0.8
+    - huggingface-hub[cli]==0.34.0
+    - transformers[accelerate,tiktoken]==4.56.0
+    - modelscope
+    - wheel
+    - setuptools
+    # usados pelo instalador do flash-attn
+    - ninja
+    - packaging
+    # scripts do projeto
+    - python-dotenv

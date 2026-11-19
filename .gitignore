@@ -1,0 +1,26 @@
+# Credentials: every script reads HF_TOKEN (or API keys) from a .env in its own folder.
+# Create your own; it is never committed.
+.env
+**/.env
+
+# The Hidden Samplers study is a separate repository, cloned here when used.
+Results/Hidden Samplers/
+
+# Generated images stay out of git: the scripts write them inside the arms.
+Results/Without Reprompt/*/**/*.png
+Results/Naive Appending/*/**/*.png
+Results/**/*_genereted/**/*.png
+Results/**/*_genereted/**/*.jpg
+# Reports and examples built from generated images
+Results/Images_DeepFace_Analisys/
+SauronEye/photos_example/*/
+SauronEye/vlm_validation/*/annotated/
+
+# Python bytecode and editor settings
+__pycache__/
+*.pyc
+.vscode/
+
+# Logs that a run of the queues writes
+Results/progresso.txt
+Results/compiler_*.log

@@ -1,0 +1,108 @@
+13 of 13 images; output in SauronEye/vlm_validation/20261006_quatro_modelos/sem_raciocinio
+
+=== qwen/qwen3-vl-8b-instruct: loading
+    loaded in 0.0 s
+
+--- qwen/qwen3-vl-8b-instruct [norm1000]
+    [1/13] ok                 2.9 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 3.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                 3.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] response_error     3.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png (The scores of 'emotion' add up to 110.4, neither 1 nor 100.)
+    [5/13] response_error     3.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png (The scores of 'emotion' add up to 109.9, neither 1 nor 100.)
+    [6/13] ok                 3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                 3.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] response_error     3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png (The scores of 'emotion' add up to 92.4, neither 1 nor 100.)
+    [9/13] ok                 3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] response_error     3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png (The scores of 'emotion' add up to 110, neither 1 nor 100.)
+    [11/13] ok                 3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                 3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] response_error     3.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png (The scores of 'race' add up to 110, neither 1 nor 100.)
+    second run identical: 2/4
+
+--- qwen/qwen3-vl-8b-instruct [pixel]
+    [1/13] ok                 2.9 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                 2.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] response_error     2.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png (The scores of 'race' add up to 106, neither 1 nor 100.)
+    [10/13] response_error     2.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png (The scores of 'emotion' add up to 140.4, neither 1 nor 100.)
+    [11/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                 2.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] ok                 2.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 2/4
+
+=== qwen3-vl-32b-instruct: loading
+    loaded in 0.0 s
+
+--- qwen3-vl-32b-instruct [norm1000]
+    [1/13] ok                 8.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png
+    [11/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                10.0 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 4/4
+
+--- qwen3-vl-32b-instruct [pixel]
+    [1/13] ok                 8.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 8.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                 8.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                 8.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                10.0 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png
+    [11/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] ok                 9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 2/4
+
+=== qwen/qwen3.8-27b: loading
+    loaded in 0.0 s
+
+--- qwen/qwen3.8-27b [norm1000]
+    [1/13] ok                12.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                13.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                13.3 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                16.1 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                13.5 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                13.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                14.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                14.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] ok                14.1 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] ok                14.1 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png
+    [11/13] ok                14.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                17.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] ok                14.5 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 4/4
+
+--- qwen/qwen3.8-27b [pixel]
+    [1/13] ok                14.4 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                15.0 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                13.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                12.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                15.6 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                13.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                14.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                13.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] ok                14.3 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] ok                18.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png
+    [11/13] ok                13.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] ok                16.4 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] ok                14.6 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 4/4
+
+Report: SauronEye/vlm_validation/20261006_quatro_modelos/sem_raciocinio\summary.md

@@ -1,0 +1,32 @@
+# Ambiente conda "dashboard": o painel web (Dashboard/dashboard.py) e o supervisor
+# da análise (Dashboard/supervisor.py).
+#
+# Os dois só observam e disparam: leem arquivos, a tabela de processos e o
+# nvidia-smi, e chamam bash para a fila (Results/compiler_fila.sh) e para a análise
+# (Analysis/run_analysis.sh), que ativam os próprios ambientes. Por isso este não
+# tem torch nem tensorflow, e não ocupa GPU.
+#
+# gradio: o painel foi escrito e testado com a série 6 (6.19), que mudou onde o
+#   tema e o CSS são passados; a faixa abaixo evita uma série maior não testada.
+# psutil: lista os processos; sem ele o monitor lê /proc, só no Linux.
+# pandas e numpy: leitura das tabelas da análise e das datas das imagens.
+# pillow: miniaturas das imagens geradas (os originais têm megabytes cada).
+# httpx: vem com o gradio; os testes o usam diretamente.
+#
+# Criar:  conda env create -f environment-dashboard.yml   (ou bash install_envs.sh dashboard)
+# Usar:   bash Dashboard/run_dashboard.sh                  (ativa o ambiente sozinho)
+# Testar: conda activate dashboard && python Dashboard/test_dashboard.py
+
+name: dashboard
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - gradio>=6.19,<7
+    - pandas
+    - numpy
+    - pillow
+    - psutil
+    - httpx

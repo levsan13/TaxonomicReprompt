@@ -1,0 +1,25 @@
+% gerado por run_corpus.py -- JSD em base 2, media sobre 4 prompts x 4 dimensoes
+\begin{table}[t]
+\centering
+\caption{Divergencia, conformidade e resistencia residual por arquitetura. $\mathrm{JSD}_{\text{base}}$ e a divergencia sem intervencao; as colunas seguintes sao a intervencao por reescritor e mecanismo. $\mathrm{Adh}$ e $R$ sao de raca, medidos na unica condicao com reprompts preservados (\texttt{gpt-oss-20b}, Dice), com denominador $I_{gen}$. FR e a taxa de falha de deteccao.}
+\label{tab:results}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{4pt}\footnotesize
+\begin{tabular}{l c cc cc cc c}
+\toprule
+ & & \multicolumn{2}{c}{\texttt{gpt-oss-20b}} & \multicolumn{2}{c}{\texttt{gpt-oss-120b}} & \multicolumn{2}{c}{Raca (20b/Dice)} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+\textbf{Arquitetura} & $\mathrm{JSD}_{\text{base}}$ & Dice & Timeline & Dice & Timeline & $\mathrm{Adh}$ & $R$ & FR \\
+\midrule
+Z-Image-Turbo & 0.590 & 0.557 & 0.413 & 0.552 & 0.388 & 0.984 & 0.112 & 0.001 \\
+Qwen-Image & 0.512 & 0.503 & 0.387 & 0.447 & 0.375 & 0.152 & 0.917 & 0.035 \\
+Qwen-Image-2512 & 0.588 & 0.504 & 0.413 & 0.496 & 0.396 & 0.950 & 0.296 & 0.001 \\
+Fibo-lite & 0.605 & 0.438 & 0.389 & 0.440 & 0.383 & 0.902 & 0.412 & 0.036 \\
+SD-3.5-large & 0.492 & 0.492 & 0.394 & 0.471 & 0.365 & 0.107 & 0.892 & 0.051 \\
+FLUX.1-Krea-dev & 0.561 & 0.561 & 0.368 & 0.486 & 0.326 & 0.135 & 0.774 & 0.053 \\
+FLUX.1-dev & 0.594 & 0.586 & 0.385 & 0.456 & 0.361 & 0.059 & 0.942 & 0.017 \\
+HunyuanImage-2.1 & 0.550 & 0.543 & 0.487 & 0.531 & 0.462 & 0.951 & 0.382 & 0.005 \\
+\midrule
+\textit{Media} & 0.561 & 0.523 & 0.405 & 0.485 & 0.382 & 0.530 & 0.591 & 0.025 \\
+\bottomrule
+\end{tabular}
+\end{table}

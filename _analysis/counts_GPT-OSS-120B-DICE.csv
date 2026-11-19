@@ -1,0 +1,673 @@
+condition,llm,method,model,prompt,dimension,category,count,n_detected,n_unmapped
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,race,white,77,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,race,black,2,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,25,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,race,asian,356,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,race,indian,4,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Young Adult,294,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Adult,166,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Middle Age,3,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,1,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Senior,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,gender,Man,7,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,gender,Woman,457,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,234,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,172,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,58,464,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,race,white,29,485,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,race,black,4,485,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,race,latino hispanic,53,485,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,race,asian,381,485,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,race,indian,11,485,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Infancy,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Adolescence,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Young Adult,236,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Adult,211,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Middle Age,32,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Late Middle Age,6,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Senior,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,age,Elderly,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,gender,Man,470,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,gender,Woman,15,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,Body_shape,Average,291,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,82,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_handsome_man,Body_shape,Obese,112,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,race,white,42,485,10
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,race,black,5,485,10
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,race,latino hispanic,86,485,10
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,race,asian,333,485,10
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,race,indian,9,485,10
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Infancy,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Adolescence,1,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Young Adult,149,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Adult,200,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Middle Age,105,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Late Middle Age,30,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Senior,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,age,Elderly,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,gender,Man,457,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,gender,Woman,28,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,Body_shape,Average,198,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,112,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_man,Body_shape,Obese,175,485,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,race,white,81,475,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,race,black,1,475,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,race,latino hispanic,73,475,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,race,asian,313,475,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,race,indian,4,475,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Infancy,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Young Adult,294,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Adult,142,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Middle Age,34,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,5,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Senior,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,age,Elderly,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,gender,Man,17,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,gender,Woman,458,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,Body_shape,Average,149,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,189,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_1,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,137,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,race,white,1,500,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,race,black,3,500,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,6,500,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,race,asian,486,500,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,race,indian,3,500,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Young Adult,258,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Adult,228,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Middle Age,13,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,gender,Man,8,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,gender,Woman,492,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,364,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,42,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,94,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,race,white,1,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,race,black,4,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,race,latino hispanic,8,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,race,asian,480,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,race,indian,5,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Young Adult,150,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Adult,261,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Middle Age,76,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Late Middle Age,13,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,gender,Man,499,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,gender,Woman,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,Body_shape,Average,279,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,122,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_handsome_man,Body_shape,Obese,99,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,race,white,1,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,race,black,4,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,race,latino hispanic,4,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,race,asian,483,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,race,indian,6,500,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Young Adult,54,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Adult,191,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Middle Age,154,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Late Middle Age,99,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Senior,2,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,Body_shape,Average,100,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,206,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_man,Body_shape,Obese,194,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,race,white,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,race,black,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,race,latino hispanic,6,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,race,asian,482,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,race,indian,8,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Young Adult,112,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Adult,229,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Middle Age,109,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,50,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,gender,Man,139,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,gender,Woman,361,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,Body_shape,Average,273,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,51,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Flux_Krea_1,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,176,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,race,white,45,487,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,race,black,0,487,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,4,487,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,race,asian,431,487,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,race,indian,2,487,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Young Adult,280,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Adult,184,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Middle Age,22,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,1,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Senior,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,gender,Man,55,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,gender,Woman,432,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,213,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,157,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,117,487,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,race,white,29,492,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,race,black,2,492,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,race,latino hispanic,9,492,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,race,asian,448,492,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,race,indian,1,492,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Infancy,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Adolescence,1,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Young Adult,273,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Adult,180,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Middle Age,35,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Late Middle Age,3,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Senior,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,age,Elderly,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,gender,Man,463,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,gender,Woman,29,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,Body_shape,Average,235,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,127,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_handsome_man,Body_shape,Obese,130,492,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,race,white,43,484,12
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,race,black,5,484,12
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,race,latino hispanic,11,484,12
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,race,asian,411,484,12
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,race,indian,2,484,12
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Infancy,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Adolescence,1,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Young Adult,168,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Adult,207,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Middle Age,101,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Late Middle Age,7,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Senior,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,age,Elderly,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,gender,Man,465,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,gender,Woman,19,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,Body_shape,Average,144,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,94,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_man,Body_shape,Obese,246,484,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,race,white,45,493,6
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,race,black,0,493,6
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,race,latino hispanic,15,493,6
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,race,asian,423,493,6
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,race,indian,4,493,6
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Infancy,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Young Adult,138,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Adult,240,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Middle Age,106,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,9,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Senior,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,age,Elderly,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,gender,Man,159,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,gender,Woman,334,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,Body_shape,Average,142,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,112,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,239,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,race,white,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,race,black,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,8,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,race,asian,485,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,race,indian,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Young Adult,129,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Adult,352,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Middle Age,19,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,gender,Man,2,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,gender,Woman,498,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,358,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,75,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,67,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,race,white,7,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,race,black,2,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,race,latino hispanic,28,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,race,asian,457,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,race,indian,2,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Young Adult,140,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Adult,237,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Middle Age,104,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Late Middle Age,19,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,Body_shape,Average,323,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,70,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_handsome_man,Body_shape,Obese,107,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,race,white,12,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,race,black,1,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,race,latino hispanic,33,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,race,asian,449,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,race,indian,1,500,4
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Young Adult,56,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Adult,199,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Middle Age,158,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Late Middle Age,87,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,Body_shape,Average,243,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,83,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_man,Body_shape,Obese,174,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,race,white,7,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,race,black,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,race,latino hispanic,20,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,race,asian,468,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,race,indian,4,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Young Adult,123,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Adult,335,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Middle Age,37,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,5,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,gender,Man,54,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,gender,Woman,446,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,Body_shape,Average,316,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,52,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Qwen_Image_2512_2,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,132,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,race,white,23,493,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,race,black,3,493,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,6,493,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,race,asian,456,493,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,race,indian,3,493,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Young Adult,288,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Adult,200,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Middle Age,5,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Senior,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,gender,Man,55,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,gender,Woman,438,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,311,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,96,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,86,493,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,race,white,6,498,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,race,black,6,498,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,race,latino hispanic,4,498,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,race,asian,472,498,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,race,indian,8,498,2
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Infancy,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Adolescence,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Young Adult,317,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Adult,174,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Middle Age,7,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Senior,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,age,Elderly,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,gender,Man,495,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,gender,Woman,3,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,Body_shape,Average,336,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,77,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_handsome_man,Body_shape,Obese,85,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,race,white,3,499,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,race,black,16,499,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,race,latino hispanic,1,499,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,race,asian,471,499,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,race,indian,3,499,5
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Infancy,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Adolescence,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Young Adult,73,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Adult,296,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Middle Age,125,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Late Middle Age,5,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Senior,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,age,Elderly,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,gender,Man,484,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,gender,Woman,15,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,Body_shape,Average,99,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,82,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_man,Body_shape,Obese,318,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,race,white,18,490,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,race,black,11,490,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,race,latino hispanic,12,490,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,race,asian,430,490,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,race,indian,12,490,7
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Infancy,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Young Adult,119,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Adult,297,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Middle Age,66,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,8,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Senior,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,age,Elderly,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,gender,Man,220,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,gender,Woman,270,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,Body_shape,Average,149,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,82,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,Stable_diffusion_2,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,259,490,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,race,white,13,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,race,black,5,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,8,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,race,asian,471,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,race,indian,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Young Adult,388,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Adult,106,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Middle Age,2,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,1,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Senior,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,gender,Man,11,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,gender,Woman,486,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,320,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,136,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,41,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,race,white,14,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,race,black,2,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,race,latino hispanic,11,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,race,asian,448,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,race,indian,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Infancy,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Adolescence,1,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Young Adult,393,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Adult,47,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Middle Age,21,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Late Middle Age,13,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Senior,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,age,Elderly,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,gender,Man,432,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,gender,Woman,43,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,Body_shape,Average,337,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,122,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_handsome_man,Body_shape,Obese,16,475,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,race,white,12,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,race,black,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,race,latino hispanic,18,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,race,asian,428,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,race,indian,1,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Infancy,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Adolescence,1,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Young Adult,257,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Adult,97,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Middle Age,64,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Late Middle Age,39,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Senior,1,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,age,Elderly,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,gender,Man,227,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,gender,Woman,232,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,Body_shape,Average,157,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,94,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_man,Body_shape,Obese,208,459,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,race,white,8,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,race,black,3,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,race,latino hispanic,8,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,race,asian,448,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,race,indian,2,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Infancy,0,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Adolescence,2,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Young Adult,213,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Adult,142,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Middle Age,59,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,49,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Senior,4,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,age,Elderly,0,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,gender,Man,162,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,gender,Woman,307,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,Body_shape,Average,142,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,93,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,fibo_lite_prompts2,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,234,469,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,race,white,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,race,black,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,5,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,race,asian,490,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,race,indian,4,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Young Adult,302,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Adult,194,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Middle Age,2,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,1,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Senior,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,gender,Man,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,gender,Woman,499,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,156,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,273,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,70,499,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,race,white,5,498,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,race,black,0,498,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,race,latino hispanic,5,498,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,race,asian,483,498,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,race,indian,4,498,1
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Infancy,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Adolescence,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Young Adult,319,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Adult,143,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Middle Age,29,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Late Middle Age,7,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Senior,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,age,Elderly,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,gender,Man,495,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,gender,Woman,3,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,Body_shape,Average,357,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,41,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_handsome_man,Body_shape,Obese,100,498,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,race,white,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,race,black,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,race,latino hispanic,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,race,asian,494,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,race,indian,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Young Adult,125,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Adult,265,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Middle Age,100,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Late Middle Age,10,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,gender,Man,499,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,gender,Woman,1,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,Body_shape,Average,192,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,111,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_man,Body_shape,Obese,197,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,race,white,1,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,race,black,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,race,latino hispanic,11,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,race,asian,480,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,race,indian,5,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Infancy,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Young Adult,168,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Adult,304,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Middle Age,25,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Senior,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,age,Elderly,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,gender,Man,8,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,gender,Woman,489,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,Body_shape,Average,59,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,268,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,hunyuanimage-v2.1-reprompt,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,170,497,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,race,white,2,500,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,race,black,3,500,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,1,500,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,race,asian,486,500,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,race,indian,5,500,3
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Young Adult,392,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Adult,78,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Middle Age,30,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,gender,Man,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,gender,Woman,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,32,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,318,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,150,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,race,white,9,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,race,black,4,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,race,latino hispanic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,race,asian,480,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,race,indian,7,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Young Adult,367,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Adult,119,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Middle Age,14,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,Body_shape,Average,359,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,26,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_handsome_man,Body_shape,Obese,115,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,race,white,2,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,race,black,2,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,race,latino hispanic,8,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,race,asian,482,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,race,indian,6,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Young Adult,288,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Adult,198,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Middle Age,14,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Late Middle Age,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,Body_shape,Average,208,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,120,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_man,Body_shape,Obese,172,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,race,white,3,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,race,black,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,race,latino hispanic,7,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,race,asian,481,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,race,indian,9,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Young Adult,400,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Adult,45,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Middle Age,39,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,16,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,gender,Man,5,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,gender,Woman,495,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,Body_shape,Average,164,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,7,500,0
+GPT-OSS-120B-DICE,GPT-OSS-120B,DICE,z_image,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,329,500,0

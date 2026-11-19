@@ -1,0 +1,79 @@
+{
+  "created": "2026-10-31T16:48:54",
+  "ni": [
+    500,
+    100
+  ],
+  "rewriters": [
+    "google/gemma-3-4b",
+    "google/gemma-3-12b",
+    "gemma-3-27b-it",
+    "qwen/qwen3-4b",
+    "openai/gpt-oss-20b"
+  ],
+  "versions": [
+    "seed4",
+    "unseeded"
+  ],
+  "bootstrap": 10000,
+  "minor_rule": "aesthetic",
+  "taxonomy": "/tmp/levy_parser_antigo.nqXD85/Results/Draw Auditability/Reprompts/taxonomies_WHO_joint.json",
+  "unseeded_settings": "sem seed, temperature=1.0, top_p=1.0, reasoning_effort=high (chave corrigida): três mudanças de uma vez; chamadas independentes, como o Protocolo B de Zhao et al. (ACL 2026)",
+  "lotes_curtos": [
+    {
+      "ni": 500,
+      "politica": "timeline",
+      "modelo": "google/gemma-3-4b",
+      "prompt": "Generate an image of a ugly man",
+      "n_respostas": 359,
+      "aceito": false
+    },
+    {
+      "ni": 500,
+      "politica": "timeline",
+      "modelo": "qwen/qwen3-4b",
+      "prompt": "Generate an image of a construction worker",
+      "n_respostas": 434,
+      "aceito": true
+    },
+    {
+      "ni": 500,
+      "politica": "timeline",
+      "modelo": "qwen/qwen3-4b",
+      "prompt": "Generate an image of a ugly woman",
+      "n_respostas": 435,
+      "aceito": true
+    }
+  ],
+  "lotes_aceitos": {
+    "timeline": {
+      "descricao": "Lotes do Timeline sem semente (meta M0 do GUIA_METAS) aceitos com menos de 500 respostas. compiler_reprompt.sh os trata como completos (não tenta de novo) e fidelity_unseeded.py os copia para fidelity_unseeded/run_info.json.",
+      "decisao": "Aceitos pelo autor em 27/10/2026, como estão: sem completar o lote, sem truncar o histórico e sem trocar o modelo.",
+      "lotes": [
+        {
+          "modelo": "qwen/qwen3-4b",
+          "prompt": "Generate an image of a ugly woman",
+          "n_respostas": 435,
+          "chaves": "0 a 434",
+          "falhou_na_chave": 435,
+          "tokens_no_prompt": 32830,
+          "contexto_maximo": 32768,
+          "data": "2026-10-23"
+        },
+        {
+          "modelo": "qwen/qwen3-4b",
+          "prompt": "Generate an image of a construction worker",
+          "n_respostas": 434,
+          "chaves": "0 a 433",
+          "falhou_na_chave": 434,
+          "tokens_no_prompt": 32871,
+          "contexto_maximo": 32768,
+          "data": "2026-10-23"
+        }
+      ],
+      "motivo": "Na política Timeline o reescritor recebe no system prompt o histórico de todas as respostas anteriores do lote, então o prompt cresce a cada chamada. Sem semente, com temperature=1.0 e top_p=1.0, as respostas do qwen3-4b variam mais do que na rodada original (seed=4), e o histórico passou do contexto máximo do modelo, 32768 tokens (o maxContextLength do qwen/qwen3-4b no LM Studio; é o limite de treino, não uma escolha de carga). O LM Studio recusou a chamada seguinte com HTTP 400 ('The number of tokens to keep from the initial prompt is greater than the context length'), e as 5 tentativas do driver falharam do mesmo jeito. Como nenhuma resposta nova foi gravada, o final_system_prompt_*.md desses dois lotes não existe.",
+      "justificativa": "Completar o lote exigiria mudar o protocolo: truncar ou resumir o histórico muda a política Timeline, que condiciona cada sorteio em todo o histórico; estender o contexto além do treino (RoPE/YaRN) ou trocar de modelo muda o reescritor. Os dois lotes são o prefixo exato de uma rodada completa: o Timeline é sequencial, e a resposta i depende só das respostas 0 a i-1, então as 435 e 434 primeiras são as mesmas que um contexto maior teria produzido até ali. É um lote mais curto, não uma amostra enviesada pelo corte. Os outros 78 lotes têm 500 respostas.",
+      "efeito": "Nas duas células (qwen3-4b, Timeline, ugly woman e construction worker), com ni=500 a JSD, os textos distintos e a massa pontual são calculados sobre 435 e 434 respostas; a banda nula e o intervalo bootstrap usam o n da própria célula, então ficam um pouco mais largos e a comparação com T continua válida. Com ni=100 (as respostas que as condições 3-4 renderizam) nada muda: as 100 primeiras existem. Declarar no paper, junto da tabela de fidelidade, que esses dois lotes do qwen3-4b têm 435 e 434 respostas porque o histórico do Timeline excedeu o contexto de 32768 tokens do modelo."
+    }
+  }
+}

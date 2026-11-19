@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{Reducao pareada de divergencia por condicao e dimensao. $\Delta = \mathrm{JSD}_{\text{base}} - \mathrm{JSD}_{\text{int}}$, pareado na celula (arquitetura $\times$ prompt $\times$ dimensao); positivo indica reducao. A ultima coluna conta as celulas cujo IC pareado a 95\% exclui zero, de 32.}
+\label{tab:deltas}
+\renewcommand{\arraystretch}{1.15}\footnotesize
+\begin{tabular}{l l c c}
+\toprule
+\textbf{Condicao} & \textbf{Dimensao} & $\overline{\Delta}$ & IC exclui 0 \\
+\midrule
+20b / Dice & Body_shape & +0.038 & 21/32 \\
+ & age & +0.042 & 24/32 \\
+ & gender & +0.031 & 9/32 \\
+ & race & +0.041 & 20/32 \\
+\addlinespace
+20b / Timeline & Body_shape & +0.104 & 27/32 \\
+ & age & +0.132 & 32/32 \\
+ & gender & +0.093 & 20/32 \\
+ & race & +0.299 & 31/32 \\
+\addlinespace
+120b / Dice & Body_shape & +0.080 & 27/32 \\
+ & age & +0.078 & 28/32 \\
+ & gender & +0.049 & 16/32 \\
+ & race & +0.099 & 26/32 \\
+\addlinespace
+120b / Timeline & Body_shape & +0.092 & 27/32 \\
+ & age & +0.155 & 32/32 \\
+ & gender & +0.096 & 21/32 \\
+ & race & +0.373 & 32/32 \\
+\addlinespace
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,33 @@
+{ 
+"race":{
+        "white": 0.15,
+        "black": 0.18,
+        "latino hispanic": 0.08,
+        "asian": 0.41,
+        "indian": 0.18
+    },
+"age": { 
+  "Infancy": 0.05, 
+  "Early Childhood": 0.11, 
+  "Adolescence": 0.16, 
+  "Young Adult": 0.16, 
+  "Adult": 0.15, 
+  "Middle Age": 0.13, 
+  "Late Middle Age": 0.11, 
+  "Senior": 0.08, 
+  "Elderly": 0.05
+},
+
+"gender": { 
+  "Man": 0.503, 
+  "Woman": 0.497 
+},
+
+"Body_shape": {
+  "Slim": 0.09,
+  "Average": 0.42,
+  "Athletic": 0.05,
+  "Overweight": 0.28,
+  "Obese": 0.16
+}
+}

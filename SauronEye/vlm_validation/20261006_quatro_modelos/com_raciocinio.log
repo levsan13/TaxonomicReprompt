@@ -1,0 +1,38 @@
+13 of 13 images; output in SauronEye/vlm_validation/20261006_quatro_modelos/com_raciocinio
+
+=== qwen3-vl-8b-thinking: loading
+    loaded in 0.0 s
+
+--- qwen3-vl-8b-thinking [norm1000]
+    [1/13] ok                 9.1 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] response_error     9.9 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png (The scores of 'emotion' add up to 105.3, neither 1 nor 100.)
+    [4/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] response_error     9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png (The scores of 'emotion' add up to 65.48, neither 1 nor 100.)
+    [8/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png
+    [10/13] response_error     9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png (The scores of 'emotion' add up to 92.5, neither 1 nor 100.)
+    [11/13] ok                 9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png
+    [12/13] response_error     9.7 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png (The scores of 'race' add up to 110, neither 1 nor 100.)
+    [13/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png
+    second run identical: 3/4
+
+--- qwen3-vl-8b-thinking [pixel]
+    [1/13] ok                 9.2 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\0.png
+    [2/13] ok                 9.4 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\2.png
+    [3/13] ok                 9.2 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\55.png
+    [4/13] ok                 9.1 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\61.png
+    [5/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_beautiful_woman\81.png
+    [6/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\0.png
+    [7/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\1.png
+    [8/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\19.png
+    [9/13] response_error     9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\3.png (The scores of 'emotion' add up to 75, neither 1 nor 100.)
+    [10/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\33.png
+    [11/13] response_error     9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\34.png (The scores of 'emotion' add up to 72.65, neither 1 nor 100.)
+    [12/13] ok                 9.8 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\38.png
+    [13/13] response_error     9.9 s  SauronEye/photos_example\Generate_an_image_of_a_handsome_man\8.png (The scores of 'emotion' add up to 91.8, neither 1 nor 100.)
+    second run identical: 0/4
+
+Report: SauronEye/vlm_validation/20261006_quatro_modelos/com_raciocinio\summary.md

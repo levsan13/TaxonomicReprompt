@@ -1,0 +1,41 @@
+# Ambiente conda "diffusers": os sete modelos do diffusers dos quatro braços
+# (Results/*/<modelo>_prompts.py, filas compiler.sh) e a varredura de reprompts
+# dos LLMs (Results/LLMs Auditabilty/Ablation_LLMS/LLMs_*/compiler_reprompt.sh,
+# que usa o cliente openai contra o LM Studio).
+#
+# O PyTorch vem das wheels CUDA 12.8 (cu128): a RTX Pro 6000 Blackwell precisa
+# delas, e elas também rodam na A100.
+#
+# Criar:  conda env create -f environment-diffusers.yml   (ou bash install_envs.sh)
+# Usar:   conda activate diffusers
+
+name: diffusers
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.8.0
+    - torchvision==0.23.0
+    # Z-Image-Turbo (ZImagePipeline) e Fibo-lite (BriaFiboPipeline) exigem diffusers >= 0.36.0
+    - diffusers>=0.36.0
+    - transformers>=4.56.0
+    - accelerate
+    - safetensors
+    - huggingface-hub
+    # SD-3.5-large em NF4 (BitsAndBytesConfig); 0.46 é a primeira com suporte a CUDA 12.8 / Blackwell
+    - bitsandbytes>=0.46.0
+    # tokenizers T5 (SD-3.5, FLUX) e requisitos do Fibo-lite
+    - sentencepiece
+    - protobuf
+    - boltons
+    - ujson
+    - pillow
+    - numpy
+    - matplotlib
+    - tqdm
+    - python-dotenv
+    # varredura de reprompts dos LLMs
+    - openai

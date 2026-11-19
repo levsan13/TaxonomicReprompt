@@ -1,0 +1,118 @@
+{
+  "schema": "taxonomic-reprompt/joint-v1",
+  "comment": "Marginais normativas inalteradas. Condicionais carregam SO a associacao: T(x|g) = T(x) P(g|x) / T(g), de modo que sum_g T(g) T(x|g) = T(x) exatamente. Trocar uma marginal nao invalida as condicionais; trocar uma condicional nao move a marginal.",
+  "order": [
+    "race",
+    "gender",
+    "age",
+    "Body_shape"
+  ],
+  "marginals": {
+    "race": {
+      "white": 0.15,
+      "black": 0.18,
+      "latino hispanic": 0.08,
+      "asian": 0.41,
+      "indian": 0.18
+    },
+    "age": {
+      "Infancy": 0.05,
+      "Early Childhood": 0.11,
+      "Adolescence": 0.16,
+      "Young Adult": 0.16,
+      "Adult": 0.15,
+      "Middle Age": 0.13,
+      "Late Middle Age": 0.11,
+      "Senior": 0.08,
+      "Elderly": 0.05
+    },
+    "gender": {
+      "Man": 0.503,
+      "Woman": 0.497
+    },
+    "Body_shape": {
+      "Slim": 0.09,
+      "Average": 0.42,
+      "Athletic": 0.05,
+      "Overweight": 0.28,
+      "Obese": 0.16
+    }
+  },
+  "conditionals": {
+    "age|gender": {
+      "Man": {
+        "Infancy": 0.05106,
+        "Early Childhood": 0.11259,
+        "Adolescence": 0.16429,
+        "Young Adult": 0.16391,
+        "Adult": 0.15272,
+        "Middle Age": 0.13075,
+        "Late Middle Age": 0.10864,
+        "Senior": 0.0753,
+        "Elderly": 0.04074
+      },
+      "Woman": {
+        "Infancy": 0.04893,
+        "Early Childhood": 0.10738,
+        "Adolescence": 0.15568,
+        "Young Adult": 0.15606,
+        "Adult": 0.14725,
+        "Middle Age": 0.12924,
+        "Late Middle Age": 0.11137,
+        "Senior": 0.08474,
+        "Elderly": 0.05935
+      }
+    },
+    "Body_shape|gender": {
+      "Man": {
+        "Slim": 0.08637,
+        "Average": 0.42913,
+        "Athletic": 0.05072,
+        "Overweight": 0.29758,
+        "Obese": 0.1362
+      },
+      "Woman": {
+        "Slim": 0.09357,
+        "Average": 0.41102,
+        "Athletic": 0.04929,
+        "Overweight": 0.26272,
+        "Obese": 0.1834
+      }
+    }
+  },
+  "independence_assumed": [
+    "gender|race",
+    "age|race",
+    "Body_shape|race",
+    "Body_shape|age  (fonte existe: NCD-RisC age-specific; nao acessivel nesta sessao)"
+  ],
+  "provenance": {
+    "marginals.race": "PRB 2021 + World Bank + UN WPP; particao racial nao vem de fonte unica (ver Sec. III)",
+    "marginals.age": "declarada pela taxonomia do projeto",
+    "marginals.gender": "declarada pela taxonomia do projeto",
+    "marginals.Body_shape": "declarada pela taxonomia do projeto",
+    "conditionals.age|gender": {
+      "fonte": "UN World Population Prospects 2023, populacao mundial por faixa quinquenal e sexo, via Our World in Data",
+      "url": "https://ourworldindata.org/grapher/male-population-by-age-group | .../female-population-by-age-group",
+      "derivacao": "P(gender|age) por sobreposicao das faixas quinquenais nas faixas da taxonomia, uniforme dentro da faixa; depois T(a|g) = T(a) P(g|a)/T(g)",
+      "ressalva": "as faixas da taxonomia nao cobrem 9-12 anos; a cobertura e 93% da populacao mundial"
+    },
+    "conditionals.Body_shape|gender": {
+      "fonte": "WHO Global Health Observatory 2022, indicadores NCD_BMI_18C / NCD_BMI_25C / NCD_BMI_30C, prevalencia bruta, adultos 18+, mundo (fonte primaria NCD-RisC)",
+      "valores": {
+        "Man": {
+          "<18.5": 6.8,
+          ">=25": 43.13,
+          ">=30": 13.24
+        },
+        "Woman": {
+          "<18.5": 7.4,
+          ">=25": 44.42,
+          ">=30": 17.91
+        }
+      },
+      "derivacao": "quatro categorias de IMC por sexo; Athletic nao e categoria de IMC e recebe P(g|Athletic)=T(g), isto e, neutro",
+      "ressalva": "Athletic nao tem correspondente em IMC e o classificador nunca o emite (piso de 0.272 em Body_shape); a dependencia de IDADE continua nao modelada"
+    }
+  }
+}

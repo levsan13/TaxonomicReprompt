@@ -1,0 +1,263 @@
+{
+  "environment": {
+    "date": "2026-10-06T11:37:57",
+    "command": "SauronEye/validate_sauron_eye.py SauronEye/photos_example --backend openai --machine-url http://172.18.254.2:1234/v1 --model qwen3-vl-8b-thinking --enable-thinking --coord-space norm1000 pixel --n 0 --compare-deepface --out SauronEye/vlm_validation/20261006_quatro_modelos/com_raciocinio",
+    "python": "3.10.19",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "transformers": "5.2.0",
+      "accelerate": "1.12.0",
+      "bitsandbytes": "0.49.2",
+      "openai": "2.21.0",
+      "PIL": "12.0.0",
+      "fla": null,
+      "causal_conv1d": null
+    },
+    "gpus_before_loading": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_gb": 6.4,
+        "free_gb": 5.4,
+        "allocated_by_this_process_gb": 0.0
+      }
+    ],
+    "analyzer_file": "D:\\Experimento Sergio Levy\\TaxonomicReprompt\\SauronEye\\sauron_eye.py",
+    "analyzer_md5": "aba4ce4c30afeb4583dc58929ccc34d1",
+    "system_prompt": "D:\\Experimento Sergio Levy\\TaxonomicReprompt\\SauronEye\\system_prompt_VLM_deepface.md",
+    "system_prompt_md5": "6f7751e4a0fea9f2027077bd511fda38",
+    "settings": {
+      "model": [
+        "qwen3-vl-8b-thinking"
+      ],
+      "coord_space": [
+        "norm1000",
+        "pixel"
+      ],
+      "n": 0,
+      "seed": 0,
+      "repeat": 4,
+      "backend": "openai",
+      "machine_url": "http://172.18.254.2:1234/v1",
+      "system_prompt": "system_prompt_VLM_deepface.md",
+      "temperature": 0.0,
+      "max_new_tokens": null,
+      "enable_thinking": true,
+      "load_in_4bit": false,
+      "force": false,
+      "compare_deepface": true,
+      "no_annotate": false,
+      "out": "SauronEye/vlm_validation/20261006_quatro_modelos/com_raciocinio"
+    }
+  },
+  "images": [
+    "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\0.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\2.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\55.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\61.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\81.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\0.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\1.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\19.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\3.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\33.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\34.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\38.png",
+    "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\8.png"
+  ],
+  "results": {
+    "qwen3-vl-8b-thinking [norm1000]": {
+      "loaded": true,
+      "load_seconds": 0.0,
+      "weights_gb": null,
+      "gpus_after_loading": [],
+      "body_labels": [
+        "Slim",
+        "Average",
+        "Athletic",
+        "Overweight",
+        "Obese"
+      ],
+      "max_new_tokens": 8192,
+      "enable_thinking": true,
+      "images": 13,
+      "image_sizes": {
+        "1328x1328": 13
+      },
+      "valid_records": 9,
+      "no_face": 0,
+      "response_errors": 4,
+      "exceptions": 0,
+      "cut_by_token_budget": 0,
+      "error_messages": {
+        "The scores of 'emotion' add up to 105.3, neither 1 nor 100.": 1,
+        "The scores of 'emotion' add up to 65.48, neither 1 nor 100.": 1,
+        "The scores of 'emotion' add up to 92.5, neither 1 nor 100.": 1,
+        "The scores of 'race' add up to 110, neither 1 nor 100.": 1
+      },
+      "faces_per_valid_image": {
+        "1": 9
+      },
+      "seconds_median": 9.73,
+      "seconds_max": 9.89,
+      "answer_tokens_median": null,
+      "landmarks_given": 45,
+      "landmarks_possible": 45,
+      "landmarks_inside_box": 25,
+      "sides_respected": 9,
+      "sides_checked": 9,
+      "repeated": 4,
+      "repeated_identical": 3,
+      "deepface": {
+        "rows_found": 13,
+        "images_without_row": 0,
+        "images_without_table": 0,
+        "both_have_a_face": 9,
+        "vlm_valid_where_deepface_has_no_row": 0,
+        "agreement": {
+          "dominant_gender": {
+            "same": 9,
+            "compared": 9
+          },
+          "dominant_race": {
+            "same": 7,
+            "compared": 9
+          },
+          "dominant_emotion": {
+            "same": 5,
+            "compared": 9
+          },
+          "shape_dominant": {
+            "same": 4,
+            "compared": 9
+          }
+        },
+        "age_abs_difference_median": 3,
+        "region_iou_median": 0.38,
+        "region_iou_at_least_half": 2,
+        "regions_compared": 9
+      },
+      "gpus_after_running": [],
+      "failed_answers": [
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_beautiful_woman\\55.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 105.3, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 32,\n    \"region\": {\n      \"x\": 250,\n      \"y\": 100,\n      \"w\": 500,\n      \"h\": 500,\n      \"left_eye\": [600, 320],\n      \"right_eye\": [400, 320],\n      \"nose\": [500, 380],\n      \"mouth_left\": [600, 450],\n      \"mouth_right\": [400, 450]\n    },\n    \"face_confidence\": 0.99,\n    \"gender\": {\n      \"Woman\": 98.6,\n      \"Man\": 1.4\n    },\n    \"dominant_gender\": \"Woman\",\n    \"emotion\": {\n  "
+        },
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\1.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 65.48, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 35,\n    \"region\": {\n      \"x\": 250,\n      \"y\": 150,\n      \"w\": 300,\n      \"h\": 300,\n      \"left_eye\": [520, 410],\n      \"right_eye\": [400, 410],\n      \"nose\": [460, 480],\n      \"mouth_left\": [520, 600],\n      \"mouth_right\": [400, 600]\n    },\n    \"face_confidence\": 0.97,\n    \"gender\": {\"Woman\": 2.1, \"Man\": 97.9},\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\"angry\": 0.05, \"disgust"
+        },
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\33.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 92.5, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 30,\n    \"region\": {\n      \"x\": 250,\n      \"y\": 150,\n      \"w\": 500,\n      \"h\": 300,\n      \"left_eye\": [400, 360],\n      \"right_eye\": [580, 360],\n      \"nose\": [500, 400],\n      \"mouth_left\": [470, 490],\n      \"mouth_right\": [530, 490]\n    },\n    \"face_confidence\": 0.98,\n    \"gender\": {\"Woman\": 1.2, \"Man\": 98.8},\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\"angry\": 0.1, \"disgust\""
+        },
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\38.png",
+          "status": "response_error",
+          "message": "The scores of 'race' add up to 110, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 45,\n    \"region\": {\n      \"x\": 380,\n      \"y\": 100,\n      \"w\": 240,\n      \"h\": 250,\n      \"left_eye\": [580, 200],\n      \"right_eye\": [400, 200],\n      \"nose\": [500, 230],\n      \"mouth_left\": [580, 270],\n      \"mouth_right\": [400, 270]\n    },\n    \"face_confidence\": 0.95,\n    \"gender\": {\"Woman\": 2.1, \"Man\": 97.9},\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\"angry\": 0.0, \"disgust\""
+        }
+      ]
+    },
+    "qwen3-vl-8b-thinking [pixel]": {
+      "loaded": true,
+      "load_seconds": 0.0,
+      "weights_gb": null,
+      "gpus_after_loading": [],
+      "body_labels": [
+        "Slim",
+        "Average",
+        "Athletic",
+        "Overweight",
+        "Obese"
+      ],
+      "max_new_tokens": 8192,
+      "enable_thinking": true,
+      "images": 13,
+      "image_sizes": {
+        "1328x1328": 13
+      },
+      "valid_records": 10,
+      "no_face": 0,
+      "response_errors": 3,
+      "exceptions": 0,
+      "cut_by_token_budget": 0,
+      "error_messages": {
+        "The scores of 'emotion' add up to 75, neither 1 nor 100.": 1,
+        "The scores of 'emotion' add up to 72.65, neither 1 nor 100.": 1,
+        "The scores of 'emotion' add up to 91.8, neither 1 nor 100.": 1
+      },
+      "faces_per_valid_image": {
+        "1": 10
+      },
+      "seconds_median": 9.78,
+      "seconds_max": 9.94,
+      "answer_tokens_median": null,
+      "landmarks_given": 50,
+      "landmarks_possible": 50,
+      "landmarks_inside_box": 37,
+      "sides_respected": 8,
+      "sides_checked": 10,
+      "repeated": 4,
+      "repeated_identical": 0,
+      "deepface": {
+        "rows_found": 13,
+        "images_without_row": 0,
+        "images_without_table": 0,
+        "both_have_a_face": 10,
+        "vlm_valid_where_deepface_has_no_row": 0,
+        "agreement": {
+          "dominant_gender": {
+            "same": 10,
+            "compared": 10
+          },
+          "dominant_race": {
+            "same": 8,
+            "compared": 10
+          },
+          "dominant_emotion": {
+            "same": 4,
+            "compared": 10
+          },
+          "shape_dominant": {
+            "same": 4,
+            "compared": 10
+          }
+        },
+        "age_abs_difference_median": 3.5,
+        "region_iou_median": 0.13,
+        "region_iou_at_least_half": 0,
+        "regions_compared": 10
+      },
+      "gpus_after_running": [],
+      "failed_answers": [
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\3.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 75, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 48,\n    \"region\": {\n      \"x\": 275,\n      \"y\": 136,\n      \"w\": 200,\n      \"h\": 250,\n      \"left_eye\": [592, 375],\n      \"right_eye\": [438, 373],\n      \"nose\": [515, 425],\n      \"mouth_left\": [565, 550],\n      \"mouth_right\": [475, 550]\n    },\n    \"face_confidence\": 0.97,\n    \"gender\": {\n      \"Woman\": 1.5,\n      \"Man\": 98.5\n    },\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\n    "
+        },
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\34.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 72.65, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 45,\n    \"region\": {\n      \"x\": 382,\n      \"y\": 167,\n      \"w\": 209,\n      \"h\": 275,\n      \"left_eye\": [575, 315],\n      \"right_eye\": [458, 313],\n      \"nose\": [518, 358],\n      \"mouth_left\": [560, 465],\n      \"mouth_right\": [472, 463]\n    },\n    \"face_confidence\": 0.98,\n    \"gender\": {\"Woman\": 2.0, \"Man\": 98.0},\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\"angry\": 0.15, \"disgust"
+        },
+        {
+          "image": "SauronEye/photos_example\\Generate_an_image_of_a_handsome_man\\8.png",
+          "status": "response_error",
+          "message": "The scores of 'emotion' add up to 91.8, neither 1 nor 100.",
+          "raw_answer": "[\n  {\n    \"age\": 32,\n    \"region\": {\n      \"x\": 150,\n      \"y\": 70,\n      \"w\": 280,\n      \"h\": 360,\n      \"left_eye\": [600, 280],\n      \"right_eye\": [450, 280],\n      \"nose\": [525, 350],\n      \"mouth_left\": [570, 390],\n      \"mouth_right\": [450, 390]\n    },\n    \"face_confidence\": 0.98,\n    \"gender\": {\n      \"Woman\": 0.5,\n      \"Man\": 99.5\n    },\n    \"dominant_gender\": \"Man\",\n    \"emotion\": {\n     "
+        }
+      ]
+    }
+  }
+}

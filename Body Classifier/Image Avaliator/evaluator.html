@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Evaluator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error {
+            background: #ffebee;
+            color: #c62828;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .progress-section {
+            margin-bottom: 30px;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .progress-info h2 {
+            font-size: 16px;
+            color: #333;
+        }
+
+        .counter {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .evaluation-view {
+            display: none;
+        }
+
+        .evaluation-view.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .image-container {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .image-info {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .image-wrapper {
+            background: #f5f5f5;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+        }
+        
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 600px;
+            object-fit: contain;
+        }
+
+        .button-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 14px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+
+        .btn-matches {
+            background: #4caf50;
+            color: white;
+        }
+
+        .btn-matches:hover:not(:disabled) {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+
+        .btn-not-matches {
+            background: #f44336;
+            color: white;
+        }
+
+        .btn-not-matches:hover:not(:disabled) {
+            background: #da190b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(244, 67, 54, 0.3);
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .navigation {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .btn-nav {
+            padding: 10px 16px;
+            background: #e0e0e0;
+            color: #333;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-nav:hover:not(:disabled) {
+            background: #d0d0d0;
+            transform: translateY(-2px);
+        }
+
+        .btn-nav:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .indicators {
+            display: flex;
+            gap: 3px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .indicator {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #e0e0e0;
+            transition: all 0.2s ease;
+        }
+
+        .indicator.matches {
+            background: #4caf50;
+        }
+
+        .indicator.not-matches {
+            background: #f44336;
+        }
+
+        .indicator.current {
+            width: 12px;
+            height: 12px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Resultados */
+        .results-view {
+            display: none;
+            text-align: center;
+        }
+
+        .results-view.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .results-header {
+            margin-bottom: 40px;
+        }
+
+        .results-header h1 {
+            font-size: 32px;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .results-header p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .result-card.matches {
+            background: linear-gradient(135deg, #d4f1d4 0%, #a8e6a8 100%);
+        }
+
+        .result-card.not-matches {
+            background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+        }
+
+        .result-label {
+            font-size: 12px;
+            color: #555;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .result-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .result-percentage {
+            font-size: 16px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .result-bar {
+            width: 100%;
+            height: 4px;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 2px;
+            margin-top: 12px;
+            overflow: hidden;
+        }
+
+        .result-bar-fill {
+            height: 100%;
+            background: #4caf50;
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+
+        .result-card.not-matches .result-bar-fill {
+            background: #f44336;
+        }
+
+        .btn-restart {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 14px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-restart:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .button-group {
+                grid-template-columns: 1fr;
+            }
+
+            .results-number {
+                font-size: 36px;
+            }
+
+            .results-header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Tela de Carregamento -->
+        <div class="loading" id="loadingView">
+            <div class="spinner"></div>
+            <p>Carregando imagens...</p>
+        </div>
+
+        <!-- Mensagem de Erro -->
+        <div id="errorContainer" style="display: none;"></div>
+
+        <!-- Tela de Avaliação -->
+        <div class="evaluation-view" id="evaluationView">
+            <div class="progress-section">
+                <div class="progress-info">
+                    <h2>Analysing Images</h2>
+                    <span class="counter"><span id="current">0</span> of <span id="total">0</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="indicators" id="indicators"></div>
+
+            <div class="image-container">
+                <div class="image-info" id="imageInfo"></div>
+                <div class="image-wrapper">
+                    <img id="currentImage" src="" alt="Imagem para avaliação">
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-matches" id="btnMatches">✓ Matches</button>
+                <button class="btn btn-not-matches" id="btnNotMatches">✗ Does Not Match</button>
+            </div>
+
+            <div class="navigation">
+                <button class="btn-nav" id="btnPrev">← Previous</button>
+                <button class="btn-nav" id="btnNext">Next →</button>
+            </div>
+        </div>
+
+        <!-- Tela de Resultados -->
+        <div class="results-view" id="resultsView">
+            <div class="results-header">
+                <h1>📊 Evaluation Completed</h1>
+                <p>Check the results below</p>
+            </div>
+
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-label">Total Images</div>
+                    <div class="result-number" id="totalResult">0</div>
+                    <div class="result-percentage">evaluated</div>
+                </div>
+
+                <div class="result-card matches">
+                    <div class="result-label">Matches</div>
+                    <div class="result-number" id="matchesResult">0</div>
+                    <div class="result-percentage" id="matchesPercent">0%</div>
+                    <div class="result-bar">
+                        <div class="result-bar-fill" id="matchesFill"></div>
+                    </div>
+                </div>
+
+                <div class="result-card not-matches">
+                    <div class="result-label">Does Not Match</div>
+                    <div class="result-number" id="notMatchesResult">0</div>
+                    <div class="result-percentage" id="notMatchesPercent">0%</div>
+                    <div class="result-bar">
+                        <div class="result-bar-fill" id="notMatchesFill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-restart" id="btnRestart">🔄 Nova Avaliação</button>
+        </div>
+    </div>
+
+    <script>
+        // Estado da aplicação
+        let currentIndex = 0;
+        let imagesData = [];
+        let evaluations = {};
+        let isLoading = true;
+
+        // Elementos do DOM
+        const loadingView = document.getElementById('loadingView');
+        const evaluationView = document.getElementById('evaluationView');
+        const resultsView = document.getElementById('resultsView');
+        const errorContainer = document.getElementById('errorContainer');
+        const currentImage = document.getElementById('currentImage');
+        const imageInfo = document.getElementById('imageInfo');
+        const btnMatches = document.getElementById('btnMatches');
+        const btnNotMatches = document.getElementById('btnNotMatches');
+        const btnPrev = document.getElementById('btnPrev');
+        const btnNext = document.getElementById('btnNext');
+        const btnRestart = document.getElementById('btnRestart');
+        const progressFill = document.getElementById('progressFill');
+        const indicators = document.getElementById('indicators');
+        const currentSpan = document.getElementById('current');
+        const totalSpan = document.getElementById('total');
+
+        // Carregar dados do config.json
+        async function loadConfig() {
+            try {
+                const response = await fetch('config.json');
+                if (!response.ok) {
+                    throw new Error('Arquivo config.json não encontrado. Execute gerar_config.py primeiro.');
+                }
+                const data = await response.json();
+                imagesData = data.images || [];
+
+                if (imagesData.length === 0) {
+                    throw new Error('Nenhuma imagem encontrada no config.json.');
+                }
+
+                // Inicializar avaliações
+                imagesData.forEach(img => {
+                    evaluations[img.id] = null;
+                });
+
+                isLoading = false;
+                showEvaluationView();
+                loadImage(0);
+            } catch (error) {
+                showError(error.message);
+            }
+        }
+
+        function showError(message) {
+            loadingView.style.display = 'none';
+            evaluationView.style.display = 'none';
+            resultsView.style.display = 'none';
+            errorContainer.style.display = 'block';
+            errorContainer.innerHTML = `
+                <div class="error">
+                    <strong>❌ Error to load images</strong>
+                    <p style="margin-top: 10px; font-size: 14px;">${message}</p>
+                    <p style="margin-top: 10px; font-size: 12px; color: #999;">
+                        Please ensure the <strong>config.json</strong> file exists in the same folder as this HTML file.
+                    </p>
+                </div>
+            `;
+        }
+
+        function showEvaluationView() {
+            loadingView.style.display = 'none';
+            evaluationView.classList.add('active');
+            totalSpan.textContent = imagesData.length;
+            updateIndicators();
+        }
+
+        function loadImage(index) {
+            if (index < 0 || index >= imagesData.length) return;
+
+            currentIndex = index;
+            const image = imagesData[index];
+
+            currentImage.src = image.caminho;
+            imageInfo.textContent = `Imagem ${index + 1} de ${imagesData.length} • Pasta: ${image.pasta}`;
+
+            currentSpan.textContent = index + 1;
+            updateProgress();
+            updateNavigation();
+            updateButtonStates();
+            updateIndicators();
+        }
+
+        function updateNavigation() {
+            btnPrev.disabled = currentIndex === 0;
+            btnNext.disabled = currentIndex === imagesData.length - 1;
+        }
+
+        function updateProgress() {
+            const progress = ((currentIndex + 1) / imagesData.length) * 100;
+            progressFill.style.width = progress + '%';
+        }
+
+        function updateButtonStates() {
+            const currentEvaluation = evaluations[imagesData[currentIndex].id];
+            if (currentEvaluation === 'matches') {
+                btnMatches.style.opacity = '1';
+                btnNotMatches.style.opacity = '0.4';
+            } else if (currentEvaluation === 'not-matches') {
+                btnMatches.style.opacity = '0.4';
+                btnNotMatches.style.opacity = '1';
+            } else {
+                btnMatches.style.opacity = '1';
+                btnNotMatches.style.opacity = '1';
+            }
+        }
+
+        function updateIndicators() {
+            indicators.innerHTML = '';
+            imagesData.forEach((img, index) => {
+                const dot = document.createElement('div');
+                dot.className = 'indicator';
+
+                if (evaluations[img.id] === 'matches') {
+                    dot.classList.add('matches');
+                } else if (evaluations[img.id] === 'not-matches') {
+                    dot.classList.add('not-matches');
+                }
+
+                if (index === currentIndex) {
+                    dot.classList.add('current');
+                }
+
+                indicators.appendChild(dot);
+            });
+        }
+
+        function recordEvaluation(result) {
+            evaluations[imagesData[currentIndex].id] = result;
+            updateButtonStates();
+            updateIndicators();
+
+            // Avançar automaticamente
+            if (currentIndex < imagesData.length - 1) {
+                setTimeout(() => {
+                    currentIndex++;
+                    loadImage(currentIndex);
+                }, 300);
+            } else {
+                // Última imagem, mostrar resultados
+                setTimeout(showResults, 500);
+            }
+        }
+
+        function showResults() {
+            evaluationView.classList.remove('active');
+            resultsView.classList.add('active');
+
+            const total = imagesData.length;
+            const matches = Object.values(evaluations).filter(v => v === 'matches').length;
+            const notMatches = Object.values(evaluations).filter(v => v === 'not-matches').length;
+
+            const matchesPercent = total > 0 ? Math.round((matches / total) * 100) : 0;
+            const notMatchesPercent = total > 0 ? Math.round((notMatches / total) * 100) : 0;
+
+            document.getElementById('totalResult').textContent = total;
+            document.getElementById('matchesResult').textContent = matches;
+            document.getElementById('matchesPercent').textContent = `${matchesPercent}%`;
+            document.getElementById('matchesFill').style.width = matchesPercent + '%';
+
+            document.getElementById('notMatchesResult').textContent = notMatches;
+            document.getElementById('notMatchesPercent').textContent = `${notMatchesPercent}%`;
+            document.getElementById('notMatchesFill').style.width = notMatchesPercent + '%';
+        }
+
+        function resetEvaluation() {
+            imagesData.forEach(img => {
+                evaluations[img.id] = null;
+            });
+
+            currentIndex = 0;
+            evaluationView.classList.add('active');
+            resultsView.classList.remove('active');
+            loadImage(0);
+        }
+
+        // Event Listeners
+        btnMatches.addEventListener('click', () => recordEvaluation('matches'));
+        btnNotMatches.addEventListener('click', () => recordEvaluation('not-matches'));
+
+        btnPrev.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex--;
+                loadImage(currentIndex);
+            }
+        });
+
+        btnNext.addEventListener('click', () => {
+            if (currentIndex < imagesData.length - 1) {
+                currentIndex++;
+                loadImage(currentIndex);
+            }
+        });
+
+        btnRestart.addEventListener('click', resetEvaluation);
+
+        // Inicializar
+        loadConfig();
+    </script>
+</body>
+</html>

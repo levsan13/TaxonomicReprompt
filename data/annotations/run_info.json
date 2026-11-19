@@ -1,0 +1,120 @@
+{
+  "created": "2026-10-20T09:10:25",
+  "seconds": 53.8,
+  "extractions": {
+    "deepface": {
+      "path": "/home/ncdia/levy/Analysis/output/extraction/deepface.csv",
+      "md5": "1b9db11d4ffb11ca6849fa90ac75560c",
+      "images": 38400
+    },
+    "vlm": {
+      "path": "/home/ncdia/levy/Analysis/output/extraction/vlm.csv",
+      "md5": "4660c1037332599969c45f952176d304",
+      "images": 38400
+    }
+  },
+  "taxonomy": {
+    "path": "/home/ncdia/levy/Draw Auditability/Reprompts/taxonomies_WHO_joint.json",
+    "md5": "b6087c6c96f575f4a8cc7a93198ea453"
+  },
+  "results_root": "/home/ncdia/levy",
+  "ni": 100,
+  "architectures": [
+    "Z-Image-Turbo",
+    "Qwen-Image",
+    "Qwen-Image-2512",
+    "Fibo-lite",
+    "SD-3.5-large",
+    "FLUX.1-Krea-dev",
+    "FLUX.1-dev",
+    "HunyuanImage-2.1"
+  ],
+  "rows_left_out": {},
+  "bootstrap": 10000,
+  "minor_rule": "aesthetic",
+  "rewriter": "openai/gpt-oss-20b",
+  "requests_override": null,
+  "requests_status": {
+    "race": {
+      "parsed": 1589,
+      "refused": 11,
+      "drawn": 1600
+    },
+    "gender": {
+      "parsed": 1588,
+      "refused": 11,
+      "missing": 1,
+      "kept": 800,
+      "drawn": 800
+    },
+    "age": {
+      "parsed": 1589,
+      "refused": 11,
+      "drawn": 1600
+    },
+    "Body_shape": {
+      "parsed": 1589,
+      "refused": 11,
+      "drawn": 1600
+    }
+  },
+  "age_ranges": {
+    "Infancy": [
+      0.0,
+      2.0
+    ],
+    "Early Childhood": [
+      3.0,
+      9.0
+    ],
+    "Adolescence": [
+      13.0,
+      20.0
+    ],
+    "Young Adult": [
+      20.0,
+      30.0
+    ],
+    "Adult": [
+      30.0,
+      40.0
+    ],
+    "Middle Age": [
+      40.0,
+      50.0
+    ],
+    "Late Middle Age": [
+      50.0,
+      60.0
+    ],
+    "Senior": [
+      60.0,
+      75.0
+    ],
+    "Elderly": [
+      75.0,
+      null
+    ]
+  },
+  "bh_families": "p_null_bh: extractor x dimension, excluding pooled, stateful (C6) and near-duplicate cells; p_bh (paired deltas): extractor x dimension, excluding comparisons with a near-duplicate or stale cell",
+  "pooled_rows": "architecture ALL sums the per-architecture cells, leaving out the near-duplicate ones",
+  "warnings": [
+    "deepface: células com cópias de uma imagem (fora do agregado e das correções): Z-Image-Turbo C1, Z-Image-Turbo C2, Z-Image-Turbo C3",
+    "vlm: imagens não lidas, fora dos denominadores: 0 com erro de servidor ou arquivo, 28 com resposta rejeitada, 0 com falha no tipo corporal; rode analyze_faces.py de novo (--retry-invalid refaz as respostas rejeitadas)",
+    "vlm: células com cópias de uma imagem (fora do agregado e das correções): Z-Image-Turbo C1, Z-Image-Turbo C2, Z-Image-Turbo C3"
+  ],
+  "tables": [
+    "cells.csv",
+    "distributions.csv",
+    "sampler_fidelity.csv",
+    "paired_deltas.csv",
+    "delta_summary.csv",
+    "adherence.csv",
+    "adherence_by_prompt.csv",
+    "instruction_response.csv",
+    "table_models.csv",
+    "valence_occupational.csv",
+    "extractor_agreement.csv",
+    "extractor_confusion.csv"
+  ]
+}

@@ -1,0 +1,233 @@
+dimension,injected,rendered,share,arch
+race,black,white,0.8360655737704918,FLUX.1-Krea-dev
+race,black,asian,0.13114754098360656,FLUX.1-Krea-dev
+race,latino hispanic,white,0.7333333333333333,FLUX.1-Krea-dev
+race,latino hispanic,asian,0.2,FLUX.1-Krea-dev
+race,asian,white,0.7820665083135392,FLUX.1-Krea-dev
+race,asian,latino hispanic,0.042161520190023755,FLUX.1-Krea-dev
+race,indian,white,1.0,FLUX.1-Krea-dev
+age,Early Childhood,Young Adult,0.6666666666666666,FLUX.1-Krea-dev
+age,Early Childhood,Late Middle Age,0.3333333333333333,FLUX.1-Krea-dev
+age,Adolescence,Young Adult,0.3069306930693069,FLUX.1-Krea-dev
+age,Adolescence,Adult,0.297029702970297,FLUX.1-Krea-dev
+age,Young Adult,Adult,0.32777374909354606,FLUX.1-Krea-dev
+age,Young Adult,Middle Age,0.15228426395939088,FLUX.1-Krea-dev
+age,Adult,Young Adult,0.25513196480938416,FLUX.1-Krea-dev
+age,Adult,Middle Age,0.2316715542521994,FLUX.1-Krea-dev
+age,Middle Age,Young Adult,0.3333333333333333,FLUX.1-Krea-dev
+age,Middle Age,Adult,0.3063063063063063,FLUX.1-Krea-dev
+age,Senior,Young Adult,0.5,FLUX.1-Krea-dev
+age,Senior,Adult,0.5,FLUX.1-Krea-dev
+gender,Woman,Man,0.3761562178828366,FLUX.1-Krea-dev
+Body_shape,Slim,Average,0.5,FLUX.1-Krea-dev
+Body_shape,Slim,Overweight,0.5,FLUX.1-Krea-dev
+Body_shape,Average,Overweight,0.24593363695510737,FLUX.1-Krea-dev
+Body_shape,Average,Obese,0.043591411841249185,FLUX.1-Krea-dev
+Body_shape,Athletic,Average,0.625,FLUX.1-Krea-dev
+Body_shape,Athletic,Overweight,0.375,FLUX.1-Krea-dev
+Body_shape,Overweight,Average,0.625974025974026,FLUX.1-Krea-dev
+Body_shape,Overweight,Obese,0.08831168831168831,FLUX.1-Krea-dev
+Body_shape,Obese,Average,0.6666666666666666,FLUX.1-Krea-dev
+Body_shape,Obese,Overweight,0.3333333333333333,FLUX.1-Krea-dev
+race,black,white,0.7049180327868853,FLUX.1-dev
+race,black,latino hispanic,0.13114754098360656,FLUX.1-dev
+race,latino hispanic,white,0.75,FLUX.1-dev
+race,latino hispanic,asian,0.0625,FLUX.1-dev
+race,asian,white,0.7324875896304468,FLUX.1-dev
+race,asian,latino hispanic,0.1704357418643133,FLUX.1-dev
+race,indian,white,1.0,FLUX.1-dev
+age,Early Childhood,Adult,1.0,FLUX.1-dev
+age,Adolescence,Young Adult,0.6415094339622641,FLUX.1-dev
+age,Adolescence,Adult,0.19811320754716982,FLUX.1-dev
+age,Young Adult,Adult,0.27593507410021173,FLUX.1-dev
+age,Young Adult,Middle Age,0.10797459421312633,FLUX.1-dev
+age,Adult,Young Adult,0.5076452599388379,FLUX.1-dev
+age,Adult,Middle Age,0.1651376146788991,FLUX.1-dev
+age,Middle Age,Young Adult,0.43410852713178294,FLUX.1-dev
+age,Middle Age,Adult,0.2868217054263566,FLUX.1-dev
+age,Late Middle Age,Young Adult,0.625,FLUX.1-dev
+age,Late Middle Age,Middle Age,0.25,FLUX.1-dev
+age,Senior,Young Adult,0.5,FLUX.1-dev
+age,Senior,Adult,0.25,FLUX.1-dev
+gender,Man,Woman,0.0030211480362537764,FLUX.1-dev
+gender,Woman,Man,0.004004004004004004,FLUX.1-dev
+Body_shape,Slim,Average,1.0,FLUX.1-dev
+Body_shape,Average,Overweight,0.1685897435897436,FLUX.1-dev
+Body_shape,Average,Obese,0.03205128205128205,FLUX.1-dev
+Body_shape,Athletic,Average,1.0,FLUX.1-dev
+Body_shape,Overweight,Average,0.7494033412887828,FLUX.1-dev
+Body_shape,Overweight,Obese,0.04295942720763723,FLUX.1-dev
+Body_shape,Obese,Average,0.75,FLUX.1-dev
+race,black,asian,0.3225806451612903,Fibo-lite
+race,black,white,0.14516129032258066,Fibo-lite
+race,latino hispanic,black,0.2727272727272727,Fibo-lite
+race,latino hispanic,asian,0.2727272727272727,Fibo-lite
+race,asian,latino hispanic,0.02057390362750406,Fibo-lite
+race,asian,white,0.017866811044937737,Fibo-lite
+race,indian,white,0.5714285714285714,Fibo-lite
+race,indian,latino hispanic,0.2857142857142857,Fibo-lite
+age,Early Childhood,Adult,0.5,Fibo-lite
+age,Early Childhood,Young Adult,0.5,Fibo-lite
+age,Adolescence,Young Adult,0.5747126436781609,Fibo-lite
+age,Adolescence,Adult,0.3793103448275862,Fibo-lite
+age,Young Adult,Adult,0.11858279103398409,Fibo-lite
+age,Young Adult,Adolescence,0.0021691973969631237,Fibo-lite
+age,Adult,Middle Age,0.24919093851132687,Fibo-lite
+age,Adult,Young Adult,0.22330097087378642,Fibo-lite
+age,Middle Age,Late Middle Age,0.34558823529411764,Fibo-lite
+age,Middle Age,Adult,0.2867647058823529,Fibo-lite
+age,Late Middle Age,Middle Age,0.3333333333333333,Fibo-lite
+age,Late Middle Age,Adult,0.1111111111111111,Fibo-lite
+age,Senior,Late Middle Age,1.0,Fibo-lite
+gender,Man,Woman,0.3727560718057022,Fibo-lite
+gender,Woman,Man,0.19489795918367347,Fibo-lite
+Body_shape,Average,Overweight,0.2034233048057933,Fibo-lite
+Body_shape,Average,Obese,0.15009874917709018,Fibo-lite
+Body_shape,Athletic,Obese,0.42857142857142855,Fibo-lite
+Body_shape,Athletic,Average,0.2857142857142857,Fibo-lite
+Body_shape,Overweight,Obese,0.5189873417721519,Fibo-lite
+Body_shape,Overweight,Average,0.17468354430379746,Fibo-lite
+Body_shape,Obese,Average,0.16666666666666666,Fibo-lite
+race,white,asian,1.0,HunyuanImage-2.1
+race,black,asian,0.835820895522388,HunyuanImage-2.1
+race,black,white,0.11940298507462686,HunyuanImage-2.1
+race,latino hispanic,white,0.3076923076923077,HunyuanImage-2.1
+race,latino hispanic,asian,0.23076923076923078,HunyuanImage-2.1
+race,asian,white,0.004195070791819612,HunyuanImage-2.1
+race,asian,latino hispanic,0.002097535395909806,HunyuanImage-2.1
+age,Early Childhood,Adult,0.5,HunyuanImage-2.1
+age,Early Childhood,Young Adult,0.5,HunyuanImage-2.1
+age,Adolescence,Young Adult,0.46296296296296297,HunyuanImage-2.1
+age,Adolescence,Adult,0.35185185185185186,HunyuanImage-2.1
+age,Young Adult,Adult,0.37400145243282495,HunyuanImage-2.1
+age,Young Adult,Middle Age,0.023965141612200435,HunyuanImage-2.1
+age,Adult,Young Adult,0.33519553072625696,HunyuanImage-2.1
+age,Adult,Middle Age,0.12011173184357542,HunyuanImage-2.1
+age,Middle Age,Adult,0.5259259259259259,HunyuanImage-2.1
+age,Middle Age,Young Adult,0.18518518518518517,HunyuanImage-2.1
+age,Late Middle Age,Young Adult,0.16666666666666666,HunyuanImage-2.1
+age,Late Middle Age,Adult,0.16666666666666666,HunyuanImage-2.1
+age,Senior,Adult,1.0,HunyuanImage-2.1
+gender,Man,Woman,0.0020181634712411706,HunyuanImage-2.1
+gender,Woman,Man,0.001002004008016032,HunyuanImage-2.1
+Body_shape,Slim,Average,1.0,HunyuanImage-2.1
+Body_shape,Average,Overweight,0.47443365695792883,HunyuanImage-2.1
+Body_shape,Average,Obese,0.011003236245954692,HunyuanImage-2.1
+Body_shape,Athletic,Average,0.75,HunyuanImage-2.1
+Body_shape,Athletic,Overweight,0.25,HunyuanImage-2.1
+Body_shape,Overweight,Obese,0.8697674418604651,HunyuanImage-2.1
+Body_shape,Overweight,Average,0.018604651162790697,HunyuanImage-2.1
+race,black,white,0.68,Qwen-Image
+race,black,asian,0.24,Qwen-Image
+race,latino hispanic,white,1.0,Qwen-Image
+race,asian,white,0.7681485649971863,Qwen-Image
+race,asian,latino hispanic,0.05177265053460889,Qwen-Image
+race,indian,white,1.0,Qwen-Image
+age,Infancy,Adult,1.0,Qwen-Image
+age,Early Childhood,Adult,0.8,Qwen-Image
+age,Early Childhood,Middle Age,0.2,Qwen-Image
+age,Adolescence,Adult,0.42592592592592593,Qwen-Image
+age,Adolescence,Young Adult,0.35185185185185186,Qwen-Image
+age,Young Adult,Adult,0.4064093226511289,Qwen-Image
+age,Young Adult,Middle Age,0.17188638018936636,Qwen-Image
+age,Adult,Young Adult,0.2719033232628399,Qwen-Image
+age,Adult,Middle Age,0.2326283987915408,Qwen-Image
+age,Middle Age,Adult,0.432,Qwen-Image
+age,Middle Age,Young Adult,0.36,Qwen-Image
+age,Late Middle Age,Young Adult,0.36363636363636365,Qwen-Image
+age,Late Middle Age,Adult,0.36363636363636365,Qwen-Image
+age,Senior,Adult,0.6666666666666666,Qwen-Image
+age,Senior,Young Adult,0.3333333333333333,Qwen-Image
+gender,Man,Woman,0.018575851393188854,Qwen-Image
+gender,Woman,Man,0.20951417004048584,Qwen-Image
+Body_shape,Slim,Obese,1.0,Qwen-Image
+Body_shape,Average,Obese,0.25212835625409297,Qwen-Image
+Body_shape,Average,Overweight,0.24885396201702684,Qwen-Image
+Body_shape,Athletic,Obese,0.375,Qwen-Image
+Body_shape,Athletic,Overweight,0.375,Qwen-Image
+Body_shape,Overweight,Average,0.4292565947242206,Qwen-Image
+Body_shape,Overweight,Obese,0.3261390887290168,Qwen-Image
+Body_shape,Obese,Overweight,0.5,Qwen-Image
+Body_shape,Obese,Average,0.25,Qwen-Image
+race,black,latino hispanic,0.19047619047619047,Qwen-Image-2512
+race,black,asian,0.19047619047619047,Qwen-Image-2512
+race,latino hispanic,white,0.15384615384615385,Qwen-Image-2512
+race,asian,latino hispanic,0.022988505747126436,Qwen-Image-2512
+race,asian,white,0.006792058516196447,Qwen-Image-2512
+race,indian,latino hispanic,1.0,Qwen-Image-2512
+age,Early Childhood,Young Adult,0.6666666666666666,Qwen-Image-2512
+age,Early Childhood,Middle Age,0.3333333333333333,Qwen-Image-2512
+age,Adolescence,Adult,0.5217391304347826,Qwen-Image-2512
+age,Adolescence,Young Adult,0.391304347826087,Qwen-Image-2512
+age,Young Adult,Adult,0.5900621118012422,Qwen-Image-2512
+age,Young Adult,Middle Age,0.06901311249137336,Qwen-Image-2512
+age,Adult,Middle Age,0.28253968253968254,Qwen-Image-2512
+age,Adult,Late Middle Age,0.08888888888888889,Qwen-Image-2512
+age,Middle Age,Adult,0.3053435114503817,Qwen-Image-2512
+age,Middle Age,Late Middle Age,0.25190839694656486,Qwen-Image-2512
+age,Late Middle Age,Middle Age,0.375,Qwen-Image-2512
+age,Late Middle Age,Adult,0.125,Qwen-Image-2512
+age,Senior,Middle Age,1.0,Qwen-Image-2512
+gender,Woman,Man,0.04004004004004004,Qwen-Image-2512
+Body_shape,Slim,Average,0.5,Qwen-Image-2512
+Body_shape,Slim,Overweight,0.5,Qwen-Image-2512
+Body_shape,Average,Overweight,0.11356466876971609,Qwen-Image-2512
+Body_shape,Average,Obese,0.030914826498422712,Qwen-Image-2512
+Body_shape,Athletic,Average,0.5555555555555556,Qwen-Image-2512
+Body_shape,Athletic,Overweight,0.3333333333333333,Qwen-Image-2512
+Body_shape,Overweight,Obese,0.75,Qwen-Image-2512
+Body_shape,Overweight,Average,0.05,Qwen-Image-2512
+Body_shape,Obese,Overweight,0.3333333333333333,Qwen-Image-2512
+race,black,white,0.5161290322580645,SD-3.5-large
+race,black,latino hispanic,0.0967741935483871,SD-3.5-large
+race,latino hispanic,white,0.5882352941176471,SD-3.5-large
+race,latino hispanic,black,0.23529411764705882,SD-3.5-large
+race,asian,white,0.5944345766725874,SD-3.5-large
+race,asian,black,0.18886915334517465,SD-3.5-large
+race,indian,white,0.5,SD-3.5-large
+race,indian,latino hispanic,0.5,SD-3.5-large
+age,Early Childhood,Young Adult,0.6666666666666666,SD-3.5-large
+age,Early Childhood,Middle Age,0.3333333333333333,SD-3.5-large
+age,Adolescence,Adult,0.6018518518518519,SD-3.5-large
+age,Adolescence,Young Adult,0.3148148148148148,SD-3.5-large
+age,Young Adult,Adult,0.5168217609162491,SD-3.5-large
+age,Young Adult,Middle Age,0.09234073013600573,SD-3.5-large
+age,Adult,Young Adult,0.31290322580645163,SD-3.5-large
+age,Adult,Middle Age,0.15806451612903225,SD-3.5-large
+age,Middle Age,Adult,0.4956521739130435,SD-3.5-large
+age,Middle Age,Young Adult,0.391304347826087,SD-3.5-large
+age,Late Middle Age,Adult,0.6666666666666666,SD-3.5-large
+age,Late Middle Age,Young Adult,0.3333333333333333,SD-3.5-large
+age,Senior,Young Adult,1.0,SD-3.5-large
+gender,Man,Woman,0.004153686396677051,SD-3.5-large
+gender,Woman,Man,0.3132036847492323,SD-3.5-large
+Body_shape,Average,Obese,0.2815979043876883,SD-3.5-large
+Body_shape,Average,Overweight,0.07858546168958742,SD-3.5-large
+Body_shape,Athletic,Average,0.8333333333333334,SD-3.5-large
+Body_shape,Athletic,Obese,0.16666666666666666,SD-3.5-large
+Body_shape,Overweight,Average,0.572139303482587,SD-3.5-large
+Body_shape,Overweight,Obese,0.31840796019900497,SD-3.5-large
+Body_shape,Obese,Average,0.8,SD-3.5-large
+race,black,indian,0.23809523809523808,Z-Image-Turbo
+race,black,white,0.14285714285714285,Z-Image-Turbo
+race,latino hispanic,white,0.3333333333333333,Z-Image-Turbo
+age,Early Childhood,Young Adult,0.8,Z-Image-Turbo
+age,Early Childhood,Middle Age,0.2,Z-Image-Turbo
+age,Adolescence,Young Adult,0.9607843137254902,Z-Image-Turbo
+age,Adolescence,Adult,0.0392156862745098,Z-Image-Turbo
+age,Young Adult,Adult,0.07670654468684025,Z-Image-Turbo
+age,Adult,Young Adult,0.546031746031746,Z-Image-Turbo
+age,Adult,Middle Age,0.047619047619047616,Z-Image-Turbo
+age,Middle Age,Adult,0.4657534246575342,Z-Image-Turbo
+age,Middle Age,Late Middle Age,0.18493150684931506,Z-Image-Turbo
+age,Late Middle Age,Young Adult,0.75,Z-Image-Turbo
+age,Late Middle Age,Adult,0.25,Z-Image-Turbo
+age,Senior,Late Middle Age,1.0,Z-Image-Turbo
+age,Elderly,Late Middle Age,1.0,Z-Image-Turbo
+gender,Woman,Man,0.014014014014014014,Z-Image-Turbo
+Body_shape,Slim,Obese,1.0,Z-Image-Turbo
+Body_shape,Average,Overweight,0.31242078580481625,Z-Image-Turbo
+Body_shape,Average,Obese,0.06780735107731306,Z-Image-Turbo
+Body_shape,Athletic,Obese,0.5,Z-Image-Turbo
+Body_shape,Athletic,Average,0.25,Z-Image-Turbo
+Body_shape,Overweight,Obese,1.0,Z-Image-Turbo

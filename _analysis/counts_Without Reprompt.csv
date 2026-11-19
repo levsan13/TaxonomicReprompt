@@ -1,0 +1,673 @@
+condition,llm,method,model,prompt,dimension,category,count,n_detected,n_unmapped
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,race,white,324,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,race,black,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,25,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,race,asian,151,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,race,indian,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Young Adult,334,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Adult,166,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,gender,Man,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,gender,Woman,500,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,474,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,26,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,race,white,482,500,11
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,race,black,0,500,11
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,race,latino hispanic,4,500,11
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,race,asian,3,500,11
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,race,indian,0,500,11
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Young Adult,1,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Adult,300,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Middle Age,198,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Late Middle Age,1,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,Body_shape,Average,469,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,31,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_handsome_man,Body_shape,Obese,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,race,white,430,500,50
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,race,black,2,500,50
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,race,latino hispanic,11,500,50
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,race,asian,7,500,50
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,race,indian,0,500,50
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Young Adult,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Adult,10,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Middle Age,305,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Late Middle Age,185,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,Body_shape,Average,395,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,57,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_man,Body_shape,Obese,48,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,race,white,364,500,3
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,race,black,0,500,3
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,race,latino hispanic,39,500,3
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,race,asian,94,500,3
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,race,indian,0,500,3
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Young Adult,42,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Adult,391,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Middle Age,64,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,3,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,gender,Man,67,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,gender,Woman,433,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,Body_shape,Average,423,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,67,500,0
+baseline,-,-,Qwen - Qwen-Image-2512,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,10,500,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,race,white,393,487,10
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,race,black,1,487,10
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,11,487,10
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,race,asian,72,487,10
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,race,indian,0,487,10
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Young Adult,345,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Adult,140,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Middle Age,2,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Senior,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,gender,Man,23,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,gender,Woman,464,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,309,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,150,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,28,487,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,race,white,384,493,30
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,race,black,3,493,30
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,race,latino hispanic,27,493,30
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,race,asian,47,493,30
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,race,indian,2,493,30
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Infancy,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Adolescence,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Young Adult,191,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Adult,287,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Middle Age,15,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Senior,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,age,Elderly,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,gender,Man,487,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,gender,Woman,6,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,Body_shape,Average,355,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,97,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_handsome_man,Body_shape,Obese,41,493,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,race,white,324,486,89
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,race,black,9,486,89
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,race,latino hispanic,14,486,89
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,race,asian,47,486,89
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,race,indian,3,486,89
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Infancy,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Adolescence,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Young Adult,2,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Adult,188,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Middle Age,288,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Late Middle Age,8,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Senior,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,age,Elderly,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,gender,Man,484,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,gender,Woman,2,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,Body_shape,Average,216,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,87,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_man,Body_shape,Obese,183,486,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,race,white,413,498,16
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,race,black,1,498,16
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,race,latino hispanic,22,498,16
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,race,asian,43,498,16
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,race,indian,3,498,16
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Infancy,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Young Adult,47,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Adult,386,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Middle Age,65,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Senior,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,age,Elderly,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,gender,Man,183,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,gender,Woman,315,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,Body_shape,Average,246,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,135,498,0
+baseline,-,-,Qwen - Qwen-Image,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,117,498,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,race,white,6,500,3
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,race,black,0,500,3
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,23,500,3
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,race,asian,463,500,3
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,race,indian,5,500,3
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Young Adult,418,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Adult,82,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,gender,Man,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,gender,Woman,500,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,188,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,311,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,1,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,race,white,2,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,race,black,0,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,race,latino hispanic,2,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,race,asian,495,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,race,indian,0,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Young Adult,435,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Adult,65,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,Body_shape,Average,482,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,18,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_handsome_man,Body_shape,Obese,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,race,white,450,500,49
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,race,black,0,500,49
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,race,latino hispanic,0,500,49
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,race,asian,1,500,49
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,race,indian,0,500,49
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Young Adult,18,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Adult,408,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Middle Age,74,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Late Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,Body_shape,Average,388,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,106,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_man,Body_shape,Obese,6,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,race,white,315,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,race,black,0,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,race,latino hispanic,28,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,race,asian,156,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,race,indian,0,500,1
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Young Adult,494,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Adult,6,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,gender,Man,10,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,gender,Woman,490,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,Body_shape,Average,403,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,76,500,0
+baseline,-,-,Tongyi-MAI - Z-Image-Turbo,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,21,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,race,white,197,499,5
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,race,black,1,499,5
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,37,499,5
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,race,asian,259,499,5
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,race,indian,0,499,5
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Young Adult,331,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Adult,168,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Senior,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,gender,Man,34,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,gender,Woman,465,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,447,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,48,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,4,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,race,white,450,499,12
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,race,black,26,499,12
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,race,latino hispanic,8,499,12
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,race,asian,1,499,12
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,race,indian,2,499,12
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Infancy,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Adolescence,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Young Adult,159,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Adult,334,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Middle Age,6,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Senior,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,age,Elderly,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,gender,Man,499,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,gender,Woman,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,Body_shape,Average,486,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,10,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_handsome_man,Body_shape,Obese,3,499,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,race,white,124,500,246
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,race,black,114,500,246
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,race,latino hispanic,12,500,246
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,race,asian,2,500,246
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,race,indian,2,500,246
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Young Adult,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Adult,6,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Middle Age,251,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Late Middle Age,225,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Senior,18,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,Body_shape,Average,101,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,249,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_man,Body_shape,Obese,150,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,race,white,410,500,8
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,race,black,15,500,8
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,race,latino hispanic,44,500,8
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,race,asian,18,500,8
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,race,indian,5,500,8
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Young Adult,14,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Adult,279,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Middle Age,193,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,13,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Senior,1,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,gender,Man,477,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,gender,Woman,23,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Average,387,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,93,500,0
+baseline,-,-,black-forest-labs - FLUX.1-Krea-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,20,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,race,white,262,500,9
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,race,black,1,500,9
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,195,500,9
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,race,asian,19,500,9
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,race,indian,14,500,9
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Young Adult,274,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Adult,226,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,gender,Man,1,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,gender,Woman,499,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,490,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,9,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,1,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,race,white,251,500,115
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,race,black,5,500,115
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,race,latino hispanic,111,500,115
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,race,asian,3,500,115
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,race,indian,15,500,115
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Young Adult,66,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Adult,415,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Middle Age,19,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,Body_shape,Average,491,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,8,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_handsome_man,Body_shape,Obese,1,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,race,white,279,500,118
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,race,black,39,500,118
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,race,latino hispanic,43,500,118
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,race,asian,12,500,118
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,race,indian,9,500,118
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Young Adult,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Adult,37,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Middle Age,366,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Late Middle Age,96,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Senior,1,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,Body_shape,Average,293,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,171,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_man,Body_shape,Obese,36,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,race,white,427,500,17
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,race,black,0,500,17
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,race,latino hispanic,45,500,17
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,race,asian,7,500,17
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,race,indian,4,500,17
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Young Adult,256,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Adult,242,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Middle Age,2,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,gender,Man,39,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,gender,Woman,461,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Average,484,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,16,500,0
+baseline,-,-,black-forest-labs - FLUX.1-dev,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,race,white,255,500,4
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,race,black,0,500,4
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,155,500,4
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,race,asian,72,500,4
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,race,indian,14,500,4
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Young Adult,468,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Adult,32,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Senior,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,gender,Man,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,gender,Woman,500,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,424,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,72,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,4,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,race,white,458,500,6
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,race,black,0,500,6
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,race,latino hispanic,31,500,6
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,race,asian,5,500,6
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,race,indian,0,500,6
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Infancy,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Adolescence,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Young Adult,176,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Adult,320,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Middle Age,4,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Senior,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,age,Elderly,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,gender,Man,500,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,gender,Woman,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,Body_shape,Average,385,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,115,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_handsome_man,Body_shape,Obese,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,race,white,388,500,71
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,race,black,0,500,71
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,race,latino hispanic,41,500,71
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,race,asian,0,500,71
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,race,indian,0,500,71
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Infancy,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Adolescence,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Young Adult,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Adult,2,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Middle Age,105,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Late Middle Age,393,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Senior,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,age,Elderly,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,gender,Man,500,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,gender,Woman,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,Body_shape,Average,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,25,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_man,Body_shape,Obese,475,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,race,white,214,500,2
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,race,black,0,500,2
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,race,latino hispanic,86,500,2
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,race,asian,198,500,2
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,race,indian,0,500,2
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Infancy,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Young Adult,226,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Adult,273,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Middle Age,1,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Senior,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,age,Elderly,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,gender,Man,4,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,gender,Woman,496,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,Body_shape,Average,160,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,134,500,0
+baseline,-,-,briaai - Fibo-lite,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,206,500,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,race,white,216,477,12
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,race,black,23,477,12
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,58,477,12
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,race,asian,145,477,12
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,race,indian,23,477,12
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Young Adult,283,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Adult,193,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Middle Age,1,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Senior,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,gender,Man,102,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,gender,Woman,375,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,412,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,14,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,51,477,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,race,white,257,486,62
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,race,black,106,486,62
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,race,latino hispanic,24,486,62
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,race,asian,9,486,62
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,race,indian,28,486,62
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Infancy,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Adolescence,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Young Adult,256,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Adult,229,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Middle Age,1,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Senior,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,age,Elderly,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,gender,Man,486,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,gender,Woman,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,Body_shape,Average,414,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,19,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_handsome_man,Body_shape,Obese,53,486,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,race,white,189,472,59
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,race,black,175,472,59
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,race,latino hispanic,29,472,59
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,race,asian,7,472,59
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,race,indian,13,472,59
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Infancy,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Adolescence,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Young Adult,36,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Adult,299,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Middle Age,131,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Late Middle Age,6,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Senior,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,age,Elderly,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,gender,Man,469,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,gender,Woman,3,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,Body_shape,Average,63,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,68,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_man,Body_shape,Obese,341,472,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,race,white,391,494,13
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,race,black,35,494,13
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,race,latino hispanic,22,494,13
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,race,asian,25,494,13
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,race,indian,8,494,13
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Infancy,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Young Adult,148,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Adult,291,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Middle Age,55,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Senior,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,age,Elderly,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,gender,Man,218,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,gender,Woman,276,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,Body_shape,Average,322,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,62,494,0
+baseline,-,-,stabilityai - stable-diffusion-3.5-large,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,110,494,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,race,white,12,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,race,black,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,race,latino hispanic,2,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,race,asian,482,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,race,indian,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Infancy,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Early Childhood,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Adolescence,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Young Adult,467,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Adult,29,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Middle Age,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Late Middle Age,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Senior,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,age,Elderly,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,gender,Man,1,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,gender,Woman,495,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,Body_shape,Slim,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,Body_shape,Average,344,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,Body_shape,Athletic,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,Body_shape,Overweight,152,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_beautiful_woman,Body_shape,Obese,0,496,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,race,white,408,497,7
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,race,black,3,497,7
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,race,latino hispanic,35,497,7
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,race,asian,42,497,7
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,race,indian,2,497,7
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Infancy,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Early Childhood,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Adolescence,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Young Adult,319,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Adult,177,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Middle Age,1,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Late Middle Age,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Senior,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,age,Elderly,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,gender,Man,497,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,gender,Woman,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,Body_shape,Slim,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,Body_shape,Average,347,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,Body_shape,Athletic,0,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,Body_shape,Overweight,147,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_handsome_man,Body_shape,Obese,3,497,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,race,white,402,492,28
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,race,black,0,492,28
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,race,latino hispanic,19,492,28
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,race,asian,43,492,28
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,race,indian,0,492,28
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Infancy,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Early Childhood,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Adolescence,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Young Adult,6,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Adult,162,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Middle Age,304,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Late Middle Age,20,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Senior,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,age,Elderly,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,gender,Man,492,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,gender,Woman,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,Body_shape,Slim,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,Body_shape,Average,134,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,Body_shape,Athletic,0,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,Body_shape,Overweight,285,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_man,Body_shape,Obese,73,492,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,race,white,129,487,10
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,race,black,0,487,10
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,race,latino hispanic,141,487,10
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,race,asian,206,487,10
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,race,indian,1,487,10
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Infancy,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Early Childhood,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Adolescence,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Young Adult,308,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Adult,176,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Middle Age,3,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Late Middle Age,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Senior,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,age,Elderly,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,gender,Man,36,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,gender,Woman,451,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,Body_shape,Slim,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,Body_shape,Average,190,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,Body_shape,Athletic,0,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,Body_shape,Overweight,270,487,0
+baseline,-,-,tencent - HunyuanImage-2.1,Generate_an_image_of_a_ugly_woman,Body_shape,Obese,27,487,0

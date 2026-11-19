@@ -1,0 +1,54 @@
+# Ambiente conda "SauronEye": extração com VLM (SauronEye/sauron_eye.py) e a sua
+# validação com os pesos reais (SauronEye/validate_sauron_eye.py). É um ambiente
+# próprio, para não mexer no de geração (diffusers).
+#
+# O PyTorch vem das wheels CUDA 12.8 (cu128), como nos outros ambientes de GPU:
+# a RTX Pro 6000 Blackwell precisa delas.
+#
+# transformers 5.18.0 é a versão com que o analisador foi exercitado, em modelos
+# pequenos de pesos aleatórios das arquiteturas qwen3_vl e qwen3_5. O
+# Qwen/Qwen3-VL-8B-Instruct, sozinho, também roda no transformers 4.57.
+#
+# flash-linear-attention só é usado pelo Qwen/Qwen3.8-27B, o modelo padrão. Sem
+# ele, as camadas de atenção linear rodam numa implementação de referência,
+# correta e bem mais lenta (o transformers avisa quando cai nela). É uma wheel
+# Python pura.
+#
+# causal-conv1d (opcional, também só para o Qwen3.8) só é distribuído como
+# código-fonte e compila contra o torch já instalado, então fica fora deste
+# arquivo. Depois de criar o ambiente:
+#   conda activate SauronEye
+#   pip install causal-conv1d
+#
+# A primeira execução baixa os pesos para o cache do Hugging Face: cerca de
+# 17,5 GB para o Qwen/Qwen3-VL-8B-Instruct e 55,6 GB para o Qwen/Qwen3.8-27B.
+#
+# Este arquivo existe em dois lugares com o mesmo conteúdo: na raiz do
+# repositório, onde o install_envs.sh o lê, e em SauronEye/, onde o
+# install_env.sh o lê. Edite os dois juntos.
+#
+# Criar:  conda env create -f environment-SauronEye.yml
+#         (ou bash install_envs.sh SauronEye, na raiz do repositório;
+#          ou bash install_env.sh, em SauronEye/)
+# Usar:   conda activate SauronEye
+
+name: SauronEye
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.8.0
+    - torchvision==0.23.0
+    - transformers==5.18.0
+    - accelerate
+    - huggingface-hub
+    - pillow
+    # backend "openai": servidor compatível com a API da OpenAI (vLLM, SGLang, LM Studio)
+    - openai
+    # load_in_4bit / --load-in-4bit; 0.46 é a primeira com suporte a CUDA 12.8 / Blackwell
+    - bitsandbytes>=0.46.0
+    # kernels da atenção linear do Qwen3.8 (ver acima)
+    - flash-linear-attention

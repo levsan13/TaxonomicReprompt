@@ -1,0 +1,42 @@
+# Conda environment for DeepFace
+# Notes:
+# - This YAML installs common dependencies via conda/pip.
+# - If you want GPU support, ensure your system NVIDIA driver/CUDA/cuDNN match the tensorflow wheel below.
+# - To use CPU-only, remove or comment the `cudatoolkit` line and install `tensorflow` (no GPU) or use `tensorflow-cpu` if preferred.
+
+name: deepface
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # Optional: provide a matching cudatoolkit if you want an isolated GPU-enabled env.
+  # Uncomment and set the version to match your system if desired (example below):
+  - cudatoolkit
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - scikit-image
+  - pillow
+  - tqdm
+  - pip:
+    - deepface
+    - tensorflow==2.20.0
+    - retina-face
+    - mtcnn
+    - opencv-python-headless
+    - gdown
+    - pandas
+    - matplotlib
+    - numpy
+
+# Usage:
+# Create the environment:
+#   conda env create -f environment-deepface.yml
+# Activate it:
+#   conda activate deepface
+# If you uncommented `cudatoolkit`, verify your system CUDA/driver match TensorFlow's requirements.
+# After activating, you can test with:
+#   python -c "import tensorflow as tf; print(tf.__version__, tf.test.is_built_with_cuda(), tf.config.list_physical_devices('GPU'))"

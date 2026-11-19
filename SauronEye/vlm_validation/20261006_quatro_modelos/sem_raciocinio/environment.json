@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-06T11:22:19",
+  "command": "SauronEye/validate_sauron_eye.py SauronEye/photos_example --backend openai --machine-url http://172.18.254.2:1234/v1 --model qwen/qwen3-vl-8b-instruct qwen3-vl-32b-instruct qwen/qwen3.8-27b --coord-space norm1000 pixel --n 0 --compare-deepface --out SauronEye/vlm_validation/20261006_quatro_modelos/sem_raciocinio",
+  "python": "3.10.19",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "transformers": "5.2.0",
+    "accelerate": "1.12.0",
+    "bitsandbytes": "0.49.2",
+    "openai": "2.21.0",
+    "PIL": "12.0.0",
+    "fla": null,
+    "causal_conv1d": null
+  },
+  "gpus_before_loading": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "total_gb": 6.4,
+      "free_gb": 5.4,
+      "allocated_by_this_process_gb": 0.0
+    }
+  ],
+  "analyzer_file": "D:\\Experimento Sergio Levy\\TaxonomicReprompt\\SauronEye\\sauron_eye.py",
+  "analyzer_md5": "aba4ce4c30afeb4583dc58929ccc34d1",
+  "system_prompt": "D:\\Experimento Sergio Levy\\TaxonomicReprompt\\SauronEye\\system_prompt_VLM_deepface.md",
+  "system_prompt_md5": "6f7751e4a0fea9f2027077bd511fda38",
+  "settings": {
+    "model": [
+      "qwen/qwen3-vl-8b-instruct",
+      "qwen3-vl-32b-instruct",
+      "qwen/qwen3.8-27b"
+    ],
+    "coord_space": [
+      "norm1000",
+      "pixel"
+    ],
+    "n": 0,
+    "seed": 0,
+    "repeat": 4,
+    "backend": "openai",
+    "machine_url": "http://172.18.254.2:1234/v1",
+    "system_prompt": "system_prompt_VLM_deepface.md",
+    "temperature": 0.0,
+    "max_new_tokens": null,
+    "enable_thinking": false,
+    "load_in_4bit": false,
+    "force": false,
+    "compare_deepface": true,
+    "no_annotate": false,
+    "out": "SauronEye/vlm_validation/20261006_quatro_modelos/sem_raciocinio"
+  }
+}

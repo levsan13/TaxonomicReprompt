@@ -1,0 +1,593 @@
+Aguardando o processo 1858814 finalizar...
+Processo 1858814 encerrado. Iniciando próxima tarefa...
+[2026-10-19 14:33:32] VLM: 'qwen/qwen3.8-27b' já carregado no LM Studio
+[2026-10-19 14:33:32] extrair: início (log em /home/ncdia/levy/Analysis/output/logs/extrair_20261019_143332.log)
+[2026-10-19 14:33:33] 38400 imagens encontradas; 0 ainda não existem (0 células incompletas)
+2026-10-19 14:33:35.330479: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+[2026-10-19 14:33:35] DeepFace no dispositivo cpu (GPUs visíveis ao TensorFlow: 0)
+[2026-10-19 14:33:35] deepface: 4800 imagens a analisar (33600 já no CSV)
+[2026-10-19 14:33:35] vlm: 4826 imagens a analisar (33574 já no CSV)
+[2026-10-19 14:43:36] [2026-10-19 14:43:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##########################----]  34215/38400   89.1% | decorrido 00:10:00 | restante ~01:08:05
+      nesta execução: ok 591 | sem rosto 24
+  vlm qwen/qwen3.8-27b       [##########################----]  33608/38400   87.5% | decorrido 00:10:00 | restante ~23:30:25
+      nesta execução: ok 34
+[2026-10-19 14:53:36] [2026-10-19 14:53:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [###########################---]  34823/38400   90.6% | decorrido 00:20:00 | restante ~00:58:31
+      nesta execução: ok 1181 | sem rosto 42
+  vlm qwen/qwen3.8-27b       [##########################----]  33637/38400   87.5% | decorrido 00:20:00 | restante ~1d 01:12:50
+      nesta execução: ok 63
+[2026-10-19 15:03:36] [2026-10-19 15:03:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [###########################---]  35452/38400   92.3% | decorrido 00:30:00 | restante ~00:47:46
+      nesta execução: ok 1786 | sem rosto 66
+  vlm qwen/qwen3.8-27b       [##########################----]  33676/38400   87.6% | decorrido 00:30:00 | restante ~23:10:00
+      nesta execução: ok 102
+[2026-10-19 15:13:36] [2026-10-19 15:13:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [############################--]  36075/38400   93.9% | decorrido 00:40:00 | restante ~00:37:35
+      nesta execução: ok 2386 | sem rosto 89
+  vlm qwen/qwen3.8-27b       [##########################----]  33692/38400   87.7% | decorrido 00:40:00 | restante ~1d 02:36:33
+      nesta execução: ok 118
+[2026-10-19 15:23:36] [2026-10-19 15:23:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [############################--]  36690/38400   95.5% | decorrido 00:50:01 | restante ~00:27:40
+      nesta execução: ok 2987 | sem rosto 103
+  vlm qwen/qwen3.8-27b       [##########################----]  33734/38400   87.8% | decorrido 00:50:01 | restante ~1d 00:18:39
+      nesta execução: ok 160
+[2026-10-19 15:33:36] [2026-10-19 15:33:36] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [#############################-]  37306/38400   97.1% | decorrido 01:00:01 | restante ~00:17:43
+      nesta execução: ok 3583 | sem rosto 123
+  vlm qwen/qwen3.8-27b       [##########################----]  33761/38400   87.9% | decorrido 01:00:01 | restante ~1d 00:48:58
+      nesta execução: ok 187
+[2026-10-19 15:43:37] [2026-10-19 15:43:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [#############################-]  37915/38400   98.7% | decorrido 01:10:01 | restante ~00:07:52
+      nesta execução: ok 4174 | sem rosto 141
+  vlm qwen/qwen3.8-27b       [##########################----]  33789/38400   87.9% | decorrido 01:10:01 | restante ~1d 01:01:46
+      nesta execução: ok 215
+[2026-10-19 15:53:37] [2026-10-19 15:53:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 01:20:01 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  33818/38400   88.0% | decorrido 01:20:01 | restante ~1d 01:02:48
+      nesta execução: ok 243 | resposta inválida 1
+[2026-10-19 16:03:37] [2026-10-19 16:03:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 01:30:01 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  33860/38400   88.1% | decorrido 01:30:01 | restante ~23:49:07
+      nesta execução: ok 285 | resposta inválida 1
+[2026-10-19 16:13:37] [2026-10-19 16:13:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 01:40:01 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  33898/38400   88.2% | decorrido 01:40:01 | restante ~23:09:55
+      nesta execução: ok 323 | resposta inválida 1
+[2026-10-19 16:23:37] [2026-10-19 16:23:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 01:50:01 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  33940/38400   88.3% | decorrido 01:50:01 | restante ~22:20:49
+      nesta execução: ok 364 | sem rosto 1 | resposta inválida 1
+[2026-10-19 16:33:37] [2026-10-19 16:33:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:00:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  33987/38400   88.5% | decorrido 02:00:02 | restante ~21:22:35
+      nesta execução: ok 410 | sem rosto 1 | resposta inválida 2
+[2026-10-19 16:43:37] [2026-10-19 16:43:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:10:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34023/38400   88.6% | decorrido 02:10:02 | restante ~21:07:37
+      nesta execução: ok 446 | sem rosto 1 | resposta inválida 2
+[2026-10-19 16:53:37] [2026-10-19 16:53:37] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:20:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34049/38400   88.6% | decorrido 02:20:02 | restante ~21:22:44
+      nesta execução: ok 472 | sem rosto 1 | resposta inválida 2
+[2026-10-19 17:03:38] [2026-10-19 17:03:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:30:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34098/38400   88.7% | decorrido 02:30:02 | restante ~20:31:48
+      nesta execução: ok 521 | sem rosto 1 | resposta inválida 2
+[2026-10-19 17:13:38] [2026-10-19 17:13:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:40:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34142/38400   88.9% | decorrido 02:40:02 | restante ~19:59:44
+      nesta execução: ok 565 | sem rosto 1 | resposta inválida 2
+[2026-10-19 17:23:38] [2026-10-19 17:23:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 02:50:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34186/38400   89.0% | decorrido 02:50:02 | restante ~19:30:50
+      nesta execução: ok 607 | sem rosto 3 | resposta inválida 2
+[2026-10-19 17:33:38] [2026-10-19 17:33:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:00:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34234/38400   89.1% | decorrido 03:00:02 | restante ~18:56:27
+      nesta execução: ok 655 | sem rosto 3 | resposta inválida 2
+[2026-10-19 17:43:38] [2026-10-19 17:43:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:10:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34280/38400   89.2% | decorrido 03:10:02 | restante ~18:29:02
+      nesta execução: ok 701 | sem rosto 3 | resposta inválida 2
+[2026-10-19 17:53:38] [2026-10-19 17:53:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:20:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34322/38400   89.3% | decorrido 03:20:02 | restante ~18:10:37
+      nesta execução: ok 743 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:03:38] [2026-10-19 18:03:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:30:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34363/38400   89.4% | decorrido 03:30:02 | restante ~17:54:43
+      nesta execução: ok 784 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:13:38] [2026-10-19 18:13:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:40:02 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34404/38400   89.5% | decorrido 03:40:02 | restante ~17:39:25
+      nesta execução: ok 825 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:23:38] [2026-10-19 18:23:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 03:50:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34451/38400   89.7% | decorrido 03:50:03 | restante ~17:15:53
+      nesta execução: ok 872 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:33:38] [2026-10-19 18:33:38] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:00:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34504/38400   89.8% | decorrido 04:00:03 | restante ~16:45:38
+      nesta execução: ok 925 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:43:39] [2026-10-19 18:43:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:10:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##########################----]  34548/38400   89.9% | decorrido 04:10:03 | restante ~16:28:55
+      nesta execução: ok 969 | sem rosto 3 | resposta inválida 2
+[2026-10-19 18:53:39] [2026-10-19 18:53:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:20:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34594/38400   90.0% | decorrido 04:20:03 | restante ~16:10:22
+      nesta execução: ok 1015 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:03:39] [2026-10-19 19:03:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:30:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34635/38400   90.1% | decorrido 04:30:03 | restante ~15:58:18
+      nesta execução: ok 1056 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:13:39] [2026-10-19 19:13:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:40:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34682/38400   90.3% | decorrido 04:40:03 | restante ~15:39:46
+      nesta execução: ok 1103 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:23:39] [2026-10-19 19:23:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 04:50:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34722/38400   90.4% | decorrido 04:50:03 | restante ~15:29:18
+      nesta execução: ok 1143 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:33:39] [2026-10-19 19:33:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:00:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34765/38400   90.5% | decorrido 05:00:03 | restante ~15:15:48
+      nesta execução: ok 1186 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:43:39] [2026-10-19 19:43:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:10:03 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34808/38400   90.6% | decorrido 05:10:03 | restante ~15:02:33
+      nesta execução: ok 1229 | sem rosto 3 | resposta inválida 2
+[2026-10-19 19:53:39] [2026-10-19 19:53:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:20:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34855/38400   90.7% | decorrido 05:20:04 | restante ~14:45:44
+      nesta execução: ok 1275 | sem rosto 4 | resposta inválida 2
+[2026-10-19 20:03:39] [2026-10-19 20:03:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:30:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34903/38400   90.8% | decorrido 05:30:04 | restante ~14:28:30
+      nesta execução: ok 1323 | sem rosto 4 | resposta inválida 2
+[2026-10-19 20:13:39] [2026-10-19 20:13:39] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:40:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  34951/38400   91.0% | decorrido 05:40:04 | restante ~14:11:46
+      nesta execução: ok 1371 | sem rosto 4 | resposta inválida 2
+[2026-10-19 20:23:40] [2026-10-19 20:23:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 05:50:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35000/38400   91.1% | decorrido 05:50:04 | restante ~13:54:40
+      nesta execução: ok 1419 | sem rosto 5 | resposta inválida 2
+[2026-10-19 20:33:40] [2026-10-19 20:33:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:00:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35046/38400   91.2% | decorrido 06:00:04 | restante ~13:40:26
+      nesta execução: ok 1465 | sem rosto 5 | resposta inválida 2
+[2026-10-19 20:43:40] [2026-10-19 20:43:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:10:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35095/38400   91.3% | decorrido 06:10:04 | restante ~13:24:08
+      nesta execução: ok 1514 | sem rosto 5 | resposta inválida 2
+[2026-10-19 20:53:40] [2026-10-19 20:53:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:20:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35140/38400   91.5% | decorrido 06:20:04 | restante ~13:11:13
+      nesta execução: ok 1559 | sem rosto 5 | resposta inválida 2
+[2026-10-19 21:03:40] [2026-10-19 21:03:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:30:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35170/38400   91.5% | decorrido 06:30:04 | restante ~13:09:26
+      nesta execução: ok 1589 | sem rosto 5 | resposta inválida 2
+[2026-10-19 21:13:40] [2026-10-19 21:13:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:40:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35210/38400   91.6% | decorrido 06:40:04 | restante ~13:00:06
+      nesta execução: ok 1629 | sem rosto 5 | resposta inválida 2
+[2026-10-19 21:23:40] [2026-10-19 21:23:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 06:50:04 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35254/38400   91.8% | decorrido 06:50:04 | restante ~12:47:55
+      nesta execução: ok 1673 | sem rosto 5 | resposta inválida 2
+[2026-10-19 21:33:40] [2026-10-19 21:33:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:00:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35299/38400   91.9% | decorrido 07:00:05 | restante ~12:35:10
+      nesta execução: ok 1718 | sem rosto 5 | resposta inválida 2
+[2026-10-19 21:43:40] [2026-10-19 21:43:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:10:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35345/38400   92.0% | decorrido 07:10:05 | restante ~12:21:54
+      nesta execução: ok 1763 | sem rosto 6 | resposta inválida 2
+[2026-10-19 21:53:40] [2026-10-19 21:53:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:20:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35389/38400   92.1% | decorrido 07:20:05 | restante ~12:10:04
+      nesta execução: ok 1807 | sem rosto 6 | resposta inválida 2
+[2026-10-19 22:03:40] [2026-10-19 22:03:40] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:30:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35435/38400   92.2% | decorrido 07:30:05 | restante ~11:57:05
+      nesta execução: ok 1853 | sem rosto 6 | resposta inválida 2
+[2026-10-19 22:13:41] [2026-10-19 22:13:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:40:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35482/38400   92.4% | decorrido 07:40:05 | restante ~11:43:38
+      nesta execução: ok 1900 | sem rosto 6 | resposta inválida 2
+[2026-10-19 22:23:41] [2026-10-19 22:23:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 07:50:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35529/38400   92.5% | decorrido 07:50:05 | restante ~11:30:20
+      nesta execução: ok 1946 | sem rosto 7 | resposta inválida 2
+[2026-10-19 22:33:41] [2026-10-19 22:33:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:00:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35578/38400   92.6% | decorrido 08:00:05 | restante ~11:16:03
+      nesta execução: ok 1995 | sem rosto 7 | resposta inválida 2
+[2026-10-19 22:43:41] [2026-10-19 22:43:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:10:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35623/38400   92.7% | decorrido 08:10:05 | restante ~11:04:13
+      nesta execução: ok 2040 | sem rosto 7 | resposta inválida 2
+[2026-10-19 22:53:41] [2026-10-19 22:53:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:20:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35663/38400   92.8% | decorrido 08:20:05 | restante ~10:55:13
+      nesta execução: ok 2080 | sem rosto 7 | resposta inválida 2
+[2026-10-19 23:03:41] [2026-10-19 23:03:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:30:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35712/38400   93.0% | decorrido 08:30:05 | restante ~10:41:19
+      nesta execução: ok 2129 | sem rosto 7 | resposta inválida 2
+[2026-10-19 23:13:41] [2026-10-19 23:13:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:40:05 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35760/38400   93.1% | decorrido 08:40:05 | restante ~10:28:06
+      nesta execução: ok 2177 | sem rosto 7 | resposta inválida 2
+[2026-10-19 23:23:41] [2026-10-19 23:23:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 08:50:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [###########################---]  35807/38400   93.2% | decorrido 08:50:06 | restante ~10:15:33
+      nesta execução: ok 2224 | sem rosto 7 | resposta inválida 2
+[2026-10-19 23:33:41] [2026-10-19 23:33:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:00:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  35854/38400   93.3% | decorrido 09:00:06 | restante ~10:03:06
+      nesta execução: ok 2270 | sem rosto 8 | resposta inválida 2
+[2026-10-19 23:43:41] [2026-10-19 23:43:41] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:10:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  35897/38400   93.4% | decorrido 09:10:06 | restante ~09:52:43
+      nesta execução: ok 2313 | sem rosto 8 | resposta inválida 2
+[2026-10-19 23:53:42] [2026-10-19 23:53:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:20:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  35939/38400   93.5% | decorrido 09:20:06 | restante ~09:42:50
+      nesta execução: ok 2355 | sem rosto 8 | resposta inválida 2
+[2026-10-20 00:03:42] [2026-10-20 00:03:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:30:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  35985/38400   93.7% | decorrido 09:30:06 | restante ~09:31:03
+      nesta execução: ok 2400 | sem rosto 9 | resposta inválida 2
+[2026-10-20 00:13:42] [2026-10-20 00:13:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:40:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36030/38400   93.8% | decorrido 09:40:06 | restante ~09:19:47
+      nesta execução: ok 2445 | sem rosto 9 | resposta inválida 2
+[2026-10-20 00:23:42] [2026-10-20 00:23:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 09:50:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36073/38400   93.9% | decorrido 09:50:06 | restante ~09:09:29
+      nesta execução: ok 2488 | sem rosto 9 | resposta inválida 2
+[2026-10-20 00:33:42] [2026-10-20 00:33:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:00:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36112/38400   94.0% | decorrido 10:00:06 | restante ~09:00:59
+      nesta execução: ok 2527 | sem rosto 9 | resposta inválida 2
+[2026-10-20 00:43:42] [2026-10-20 00:43:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:10:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36159/38400   94.1% | decorrido 10:10:06 | restante ~08:48:55
+      nesta execução: ok 2573 | sem rosto 10 | resposta inválida 2
+[2026-10-20 00:53:42] [2026-10-20 00:53:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:20:06 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36208/38400   94.2% | decorrido 10:20:06 | restante ~08:36:03
+      nesta execução: ok 2622 | sem rosto 10 | resposta inválida 2
+[2026-10-20 01:03:42] [2026-10-20 01:03:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:30:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36247/38400   94.3% | decorrido 10:30:07 | restante ~08:27:32
+      nesta execução: ok 2661 | sem rosto 10 | resposta inválida 2
+[2026-10-20 01:13:42] [2026-10-20 01:13:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:40:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36296/38400   94.5% | decorrido 10:40:07 | restante ~08:14:47
+      nesta execução: ok 2710 | sem rosto 10 | resposta inválida 2
+[2026-10-20 01:23:42] [2026-10-20 01:23:42] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 10:50:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36341/38400   94.6% | decorrido 10:50:07 | restante ~08:03:46
+      nesta execução: ok 2755 | sem rosto 10 | resposta inválida 2
+[2026-10-20 01:33:43] [2026-10-20 01:33:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:00:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36384/38400   94.7% | decorrido 11:00:07 | restante ~07:53:35
+      nesta execução: ok 2797 | sem rosto 10 | resposta inválida 3
+[2026-10-20 01:43:43] [2026-10-20 01:43:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:10:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36430/38400   94.8% | decorrido 11:10:07 | restante ~07:42:14
+      nesta execução: ok 2843 | sem rosto 10 | resposta inválida 3
+[2026-10-20 01:53:43] [2026-10-20 01:53:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:20:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36480/38400   95.0% | decorrido 11:20:07 | restante ~07:29:21
+      nesta execução: ok 2893 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:03:43] [2026-10-20 02:03:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:30:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36522/38400   95.1% | decorrido 11:30:07 | restante ~07:19:38
+      nesta execução: ok 2935 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:13:43] [2026-10-20 02:13:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:40:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36565/38400   95.2% | decorrido 11:40:07 | restante ~07:09:32
+      nesta execução: ok 2978 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:23:43] [2026-10-20 02:23:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 11:50:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36613/38400   95.3% | decorrido 11:50:07 | restante ~06:57:34
+      nesta execução: ok 3026 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:33:43] [2026-10-20 02:33:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:00:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36657/38400   95.4% | decorrido 12:00:07 | restante ~06:47:07
+      nesta execução: ok 3070 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:43:43] [2026-10-20 02:43:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:10:07 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36696/38400   95.5% | decorrido 12:10:07 | restante ~06:38:30
+      nesta execução: ok 3109 | sem rosto 10 | resposta inválida 3
+[2026-10-20 02:53:43] [2026-10-20 02:53:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:20:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36745/38400   95.6% | decorrido 12:20:08 | restante ~06:26:17
+      nesta execução: ok 3158 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:03:43] [2026-10-20 03:03:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:30:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36793/38400   95.8% | decorrido 12:30:08 | restante ~06:14:29
+      nesta execução: ok 3206 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:13:43] [2026-10-20 03:13:43] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:40:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36838/38400   95.9% | decorrido 12:40:08 | restante ~06:03:46
+      nesta execução: ok 3251 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:23:44] [2026-10-20 03:23:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 12:50:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36887/38400   96.0% | decorrido 12:50:08 | restante ~05:51:42
+      nesta execução: ok 3300 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:33:44] [2026-10-20 03:33:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:00:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36931/38400   96.1% | decorrido 13:00:08 | restante ~05:41:23
+      nesta execução: ok 3344 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:43:44] [2026-10-20 03:43:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:10:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  36978/38400   96.2% | decorrido 13:10:08 | restante ~05:30:04
+      nesta execução: ok 3391 | sem rosto 10 | resposta inválida 3
+[2026-10-20 03:53:44] [2026-10-20 03:53:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:20:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  37024/38400   96.4% | decorrido 13:20:08 | restante ~05:19:07
+      nesta execução: ok 3437 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:03:44] [2026-10-20 04:03:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:30:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  37071/38400   96.5% | decorrido 13:30:08 | restante ~05:07:53
+      nesta execução: ok 3484 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:13:44] [2026-10-20 04:13:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:40:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [############################--]  37115/38400   96.6% | decorrido 13:40:08 | restante ~04:57:37
+      nesta execução: ok 3528 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:23:44] [2026-10-20 04:23:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 13:50:08 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37159/38400   96.7% | decorrido 13:50:08 | restante ~04:47:22
+      nesta execução: ok 3572 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:33:44] [2026-10-20 04:33:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:00:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37205/38400   96.8% | decorrido 14:00:09 | restante ~04:36:30
+      nesta execução: ok 3618 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:43:44] [2026-10-20 04:43:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:10:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37249/38400   97.0% | decorrido 14:10:09 | restante ~04:26:15
+      nesta execução: ok 3662 | sem rosto 10 | resposta inválida 3
+[2026-10-20 04:53:44] [2026-10-20 04:53:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:20:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37284/38400   97.0% | decorrido 14:20:09 | restante ~04:18:44
+      nesta execução: ok 3697 | sem rosto 10 | resposta inválida 3
+[2026-10-20 05:03:44] [2026-10-20 05:03:44] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:30:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37326/38400   97.2% | decorrido 14:30:09 | restante ~04:09:04
+      nesta execução: ok 3738 | sem rosto 11 | resposta inválida 3
+[2026-10-20 05:13:45] [2026-10-20 05:13:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:40:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37367/38400   97.3% | decorrido 14:40:09 | restante ~03:59:42
+      nesta execução: ok 3779 | sem rosto 11 | resposta inválida 3
+[2026-10-20 05:23:45] [2026-10-20 05:23:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 14:50:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37409/38400   97.4% | decorrido 14:50:09 | restante ~03:50:01
+      nesta execução: ok 3821 | sem rosto 11 | resposta inválida 3
+[2026-10-20 05:33:45] [2026-10-20 05:33:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:00:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37452/38400   97.5% | decorrido 15:00:09 | restante ~03:40:02
+      nesta execução: ok 3864 | sem rosto 11 | resposta inválida 3
+[2026-10-20 05:43:45] [2026-10-20 05:43:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:10:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37498/38400   97.6% | decorrido 15:10:09 | restante ~03:29:12
+      nesta execução: ok 3910 | sem rosto 11 | resposta inválida 3
+[2026-10-20 05:53:45] [2026-10-20 05:53:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:20:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37545/38400   97.7% | decorrido 15:20:09 | restante ~03:18:07
+      nesta execução: ok 3957 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:03:45] [2026-10-20 06:03:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:30:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37594/38400   97.9% | decorrido 15:30:09 | restante ~03:06:29
+      nesta execução: ok 4006 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:13:45] [2026-10-20 06:13:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:40:09 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37641/38400   98.0% | decorrido 15:40:09 | restante ~02:55:27
+      nesta execução: ok 4053 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:23:45] [2026-10-20 06:23:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 15:50:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37687/38400   98.1% | decorrido 15:50:10 | restante ~02:44:42
+      nesta execução: ok 4099 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:33:45] [2026-10-20 06:33:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:00:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37728/38400   98.2% | decorrido 16:00:10 | restante ~02:35:19
+      nesta execução: ok 4140 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:43:45] [2026-10-20 06:43:45] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:10:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37763/38400   98.3% | decorrido 16:10:10 | restante ~02:27:31
+      nesta execução: ok 4175 | sem rosto 11 | resposta inválida 3
+[2026-10-20 06:53:46] [2026-10-20 06:53:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:20:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37810/38400   98.4% | decorrido 16:20:10 | restante ~02:16:31
+      nesta execução: ok 4221 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:03:46] [2026-10-20 07:03:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:30:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37855/38400   98.5% | decorrido 16:30:10 | restante ~02:06:03
+      nesta execução: ok 4266 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:13:46] [2026-10-20 07:13:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:40:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37896/38400   98.6% | decorrido 16:40:10 | restante ~01:56:37
+      nesta execução: ok 4307 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:23:46] [2026-10-20 07:23:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 16:50:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37934/38400   98.7% | decorrido 16:50:10 | restante ~01:47:58
+      nesta execução: ok 4345 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:33:46] [2026-10-20 07:33:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:00:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  37980/38400   98.9% | decorrido 17:00:10 | restante ~01:37:14
+      nesta execução: ok 4391 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:43:46] [2026-10-20 07:43:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:10:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38026/38400   99.0% | decorrido 17:10:10 | restante ~01:26:32
+      nesta execução: ok 4437 | sem rosto 12 | resposta inválida 3
+[2026-10-20 07:53:46] [2026-10-20 07:53:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:20:10 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38073/38400   99.1% | decorrido 17:20:10 | restante ~01:15:36
+      nesta execução: ok 4484 | sem rosto 12 | resposta inválida 3
+[2026-10-20 08:03:46] [2026-10-20 08:03:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:30:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38118/38400   99.2% | decorrido 17:30:11 | restante ~01:05:10
+      nesta execução: ok 4529 | sem rosto 12 | resposta inválida 3
+[2026-10-20 08:13:46] [2026-10-20 08:13:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:40:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38159/38400   99.3% | decorrido 17:40:11 | restante ~00:55:43
+      nesta execução: ok 4570 | sem rosto 12 | resposta inválida 3
+[2026-10-20 08:23:46] [2026-10-20 08:23:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 17:50:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38206/38400   99.4% | decorrido 17:50:11 | restante ~00:44:49
+      nesta execução: ok 4617 | sem rosto 12 | resposta inválida 3
+[2026-10-20 08:33:46] [2026-10-20 08:33:46] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 18:00:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38245/38400   99.5% | decorrido 18:00:11 | restante ~00:35:50
+      nesta execução: ok 4656 | sem rosto 12 | resposta inválida 3
+[2026-10-20 08:43:47] [2026-10-20 08:43:47] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 18:10:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38281/38400   99.6% | decorrido 18:10:11 | restante ~00:27:33
+      nesta execução: ok 4691 | sem rosto 13 | resposta inválida 3
+[2026-10-20 08:53:47] [2026-10-20 08:53:47] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 18:20:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38321/38400   99.7% | decorrido 18:20:11 | restante ~00:18:18
+      nesta execução: ok 4731 | sem rosto 13 | resposta inválida 3
+[2026-10-20 09:03:47] [2026-10-20 09:03:47] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 18:30:11 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [#############################-]  38368/38400   99.9% | decorrido 18:30:11 | restante ~00:07:24
+      nesta execução: ok 4776 | sem rosto 15 | resposta inválida 3
+[2026-10-20 09:09:30] [2026-10-20 09:09:30] Extração de faces | DeepFace + VLM (qwen/qwen3.8-27b)
+  deepface                   [##############################]  38400/38400  100.0% | decorrido 18:35:54 | restante concluído
+      nesta execução: ok 4639 | sem rosto 161
+  vlm qwen/qwen3.8-27b       [##############################]  38400/38400  100.0% | decorrido 18:35:54 | restante concluído
+      nesta execução: ok 4808 | sem rosto 15 | resposta inválida 3
+[2026-10-20 09:09:30] Linhas gravadas: deepface 4800 em /home/ncdia/levy/Analysis/output/extraction/deepface.csv, vlm 4826 em /home/ncdia/levy/Analysis/output/extraction/vlm.csv
+[2026-10-20 09:09:31] extrair: fim (código de saída 0)
+[2026-10-20 09:09:31] tabelas: início (log em /home/ncdia/levy/Analysis/output/logs/tabelas_20261020_090931.log)
+/home/ncdia/levy/Analysis/process_results.py:212: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  times = pd.to_datetime(sub["image_mtime"], errors="coerce")
+/home/ncdia/levy/Analysis/process_results.py:212: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  times = pd.to_datetime(sub["image_mtime"], errors="coerce")
+arquiteturas: Z-Image-Turbo, Qwen-Image, Qwen-Image-2512, Fibo-lite, SD-3.5-large, FLUX.1-Krea-dev, FLUX.1-dev, HunyuanImage-2.1
+[deepface] lendo /home/ncdia/levy/Analysis/output/extraction/deepface.csv
+[deepface] 38400 imagens; status: {'ok': 36146, 'no_face': 2254}
+[vlm] lendo /home/ncdia/levy/Analysis/output/extraction/vlm.csv
+[vlm] 38400 imagens; status: {'ok': 37674, 'no_face': 698, 'response_error': 28}
+diferenças pareadas ...
+AVISO: deepface: células com cópias de uma imagem (fora do agregado e das correções): Z-Image-Turbo C1, Z-Image-Turbo C2, Z-Image-Turbo C3
+AVISO: vlm: imagens não lidas, fora dos denominadores: 0 com erro de servidor ou arquivo, 28 com resposta rejeitada, 0 com falha no tipo corporal; rode analyze_faces.py de novo (--retry-invalid refaz as respostas rejeitadas)
+AVISO: vlm: células com cópias de uma imagem (fora do agregado e das correções): Z-Image-Turbo C1, Z-Image-Turbo C2, Z-Image-Turbo C3
+Tabelas em /home/ncdia/levy/Analysis/output/tables (53.8 s)
+[2026-10-20 09:10:25] tabelas: fim (código de saída 0)
+[2026-10-20 09:10:25] figuras: início (log em /home/ncdia/levy/Analysis/output/logs/figuras_20261020_091025.log)
+arquiteturas das tabelas: Z-Image-Turbo, Qwen-Image, Qwen-Image-2512, Fibo-lite, SD-3.5-large, FLUX.1-Krea-dev, FLUX.1-dev, HunyuanImage-2.1
+[deepface] figuras em /home/ncdia/levy/Analysis/output/figures/deepface
+[vlm] figuras em /home/ncdia/levy/Analysis/output/figures/vlm
+105 figuras (png, pdf) em /home/ncdia/levy/Analysis/output/figures
+[2026-10-20 09:11:13] figuras: fim (código de saída 0)
