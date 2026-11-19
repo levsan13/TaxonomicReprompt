@@ -953,8 +953,8 @@ Taxonomy-Guided Reprompting*.
 The manuscript lives in `Paper Files/` at the repository root as a numbered series,
 `paper_corrigido*`, each draft a PDF plus a `_fontes/` folder with its `.tex`; **the highest
 number is current** (`paper_corrigido39`, the arXiv version), and `paper_curto2` is a six-page
-version. Since 18 November 2026 the source of draft 39 lives in the private repository
-`levsan13/taxonomicreprompt-arxiv`, which Overleaf syncs; its PDF stays in `Paper Files/`. The deck is in `slides/`, and the rendered figures are in `figures/`, with PNG previews
+version. Since 18 November 2026 the source of draft 39 lives in a separate repository
+that Overleaf syncs; its PDF stays in `Paper Files/`. The deck is in `slides/`, and the rendered figures are in `figures/`, with PNG previews
 for the READMEs in `figures/readme/`.
 
 ### Citation (BibTeX)
