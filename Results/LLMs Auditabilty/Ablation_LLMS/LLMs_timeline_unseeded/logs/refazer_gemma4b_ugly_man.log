@@ -1,0 +1,16 @@
+[2026-10-30 10:22:46] início: refazer do zero google/gemma-3-4b | Generate an image of a ugly man (Timeline, sem semente)
+[2026-10-30 10:22:46] esperando: o gemma-3-12b sair do LM Studio (carregados: google/gemma-3-12b)
+[2026-10-30 10:30:31] parada para trocar a condição de espera (túnel SSH em vez do gemma-3-12b)
+[2026-10-30 10:30:53] início: refazer do zero google/gemma-3-4b | Generate an image of a ugly man (Timeline, sem semente)
+[2026-10-30 10:30:53] esperando o processo do túnel SSH terminar: 1 conexão(ões) do túnel agora; carregados: google/gemma-3-12b
+[2026-10-30 11:00:54] esperando o processo do túnel SSH terminar: 1 conexão(ões) do túnel agora; carregados: google/gemma-3-12b
+[2026-10-30 11:30:54] esperando o processo do túnel SSH terminar: 1 conexão(ões) do túnel agora; carregados: google/gemma-3-12b
+[2026-10-30 12:00:55] esperando o processo do túnel SSH terminar: 1 conexão(ões) do túnel agora; carregados: google/gemma-3-12b
+[2026-10-30 12:30:56] esperando o processo do túnel SSH terminar: 0 conexão(ões) do túnel agora; carregados: openai/gpt-oss-20b
+[2026-10-30 12:59:57] túnel SSH sem conexões há 30 min: o processo dele terminou
+[2026-10-30 12:59:57] gemma-3-12b fora do LM Studio (carregados: openai/gpt-oss-20b)
+[2026-10-30 12:59:57] GPU: 58610 MiB livres
+[2026-10-30 12:59:57] lote anterior (385 respostas) movido para _parciais/reprompts_timeline_model_google_gemma-3-4b_prompt_Generate_an_image_of_a_ugly_man_parcial_385_2026-10-30.json
+[2026-10-30 13:00:00] google/gemma-3-4b carregado (contexto 131072, 1 em paralelo); carregados: openai/gpt-oss-20b google/gemma-3-4b
+[2026-10-30 16:21:16] lote terminou (código 1): 359 de 500 respostas; google/gemma-3-4b descarregado
+[2026-10-30 16:21:16] lote INCOMPLETO (ver logs/reprompt_google_gemma-3-4b_Generate_an_image_of_a_ugly_man.log); a M0 não foi rodada

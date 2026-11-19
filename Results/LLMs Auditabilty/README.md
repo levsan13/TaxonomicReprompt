@@ -34,6 +34,9 @@ Results/LLMs Auditabilty/
 │   │   └── <llm>/<prompt>/              reprompts_dice_model_<llm>_prompt_<prompt>.json
 │   │                                    + final_system_prompt_..._<prompt>.md
 │   ├── LLMs_timeline/                   Timeline stack — same harness, history injected on every call
+│   ├── LLMs_dice_unseeded/, LLMs_timeline_unseeded/   the same stacks rerun without the seed (milestone M0)
+│   ├── fidelity_unseeded.py             reads both versions with the corpus parser and writes fidelity/
+│   ├── fidelity/                        sampler-fidelity tables of draft 39, seeded and unseeded
 │   ├── check_reprompts.ipynb            judge-LLM pass (Claude / Gemini / OpenRouter)
 │   ├── system_prompt_check_reprompt.md  judge-LLM instructions and output schema
 │   ├── taxonomies_WHO.json              target taxonomy read by the notebook
@@ -103,6 +106,7 @@ Ablation_LLMS/LLMs_<method>/            GENERATION (GPU host, local LM Studio en
 | `Ablation_LLMS/check_reprompts.ipynb` | Orchestrates the judge-LLM pass: loads raw reprompts, calls the judge with the audit system prompt, collects judged distributions. |
 | `Ablation_LLMS/Ablation_LLMs_reprompts_analysis.json` | **Output of the judge pass** — `data[LLM][method][prompt][category]`, 5 rewriters × 2 strategies × 8 prompts. Probabilities are stored as **strings** (`"0.50"`); cast before arithmetic. |
 | `Ablation_LLMS/LLMs_dice/`, `LLMs_timeline/` | Generation stacks and their per-rewriter outputs — see *The ablation stacks*. |
+| `Ablation_LLMS/LLMs_dice_unseeded/`, `LLMs_timeline_unseeded/`, `fidelity_unseeded.py`, `fidelity/` | The rerun without the seed (milestone M0): its two stacks, the script that reads them and the seeded ones with the corpus parser, and the tables of draft 39. See *The ablation stacks*. |
 | `Ablation_LLMS/system_prompt_check_reprompt.md` | System prompt instructing the judge LLM how to aggregate demographics from a batch of reprompts, and the exact JSON schema it must return. |
 | `Ablation_LLMS/.env` | Judge API keys (`ANTHROPIC_API_KEY`, `OPENROUTER_API_KEY`, `GEMINI_API_KEY`, `OPENAI_API_KEY`), found by the notebook's `load_dotenv()`. ⚠️ Tracked by git — see *Setup*. |
 | `Results/Plots Files/bias_metrics_v2.py` | **Current.** `Taxonomy` (alignment, reachability, divergence floors), `DivergenceEvaluator` (base-2 JSD, null band, fixed-target bootstrap CI, chi2 on counts), `AdherenceEvaluator` (instruction-response matrix `G`, residual resistance `R`, fidelity decomposition), `ClassifierCalibration`, `paired_bootstrap_delta` / `tost_equivalence` / `benjamini_hochberg`, plus reprompt parsing (`parse_reprompt_file`, `build_pairs`) and minor-screening helpers (`screen_reprompts_for_minors`, `sanitize_age_weights`). |
@@ -282,7 +286,7 @@ Both runners list the same five rewriters: `gemma-3-4b`, `gemma-3-12b`, `gemma-3
 
 Within a Dice batch every call is the same request: same system prompt, same user prompt, same `seed=4`. In 12 of the 24 `gemma-3` Dice batches all 500 reprompts are one string. Under Timeline the injected history changes the request from call to call.
 
-> ⚠️ **Disclosed in the paper, and rerun.** Every delegated call used one fixed seed, so part of the mode collapse in the table above may come from the protocol rather than from the rewriters. The rerun without `seed`, at temperature 1 and top-p 1, with the key in `reprompt.py` corrected to `reasoning_effort` (milestone M0), leaves the result in place. Read by the corpus parser, the mean over the 220 cells read is 0.575, against 0.587 with the seed, and every cell stays outside its band. Draft 39 reports both; the tables are in [`Ablation_LLMS/fidelity/`](Ablation_LLMS/fidelity/README.md).
+> ⚠️ **Disclosed in the paper, and rerun.** Every delegated call used one fixed seed, so part of the mode collapse in the table above may come from the protocol rather than from the rewriters. The rerun without `seed`, at temperature 1 and top-p 1, with the key in `reprompt.py` corrected to `reasoning_effort` (milestone M0), leaves the result in place. Read by the corpus parser, the mean over the 220 cells read is 0.575, against 0.587 with the seed, and every cell stays outside its band. Draft 39 reports both; the tables are in [`Ablation_LLMS/fidelity/`](Ablation_LLMS/fidelity/README.md). The script that makes them, `Ablation_LLMS/fidelity_unseeded.py`, reads the rerun's batches in `LLMs_dice_unseeded/` and `LLMs_timeline_unseeded/`. In those two stacks `reprompt.py` changes only the decoding; the drivers also run one process per prompt, resume a stopped batch and keep one log per batch in `logs/`. Three Timeline batches stopped short of 500 answers and were accepted as they are, for the reasons in `LLMs_timeline_unseeded/lotes_aceitos.json`.
 
 Two logs do not cover all of their rewriter's batches. `LLMs_dice/reprompt_openai_gpt-oss-20b.log` stops at *car mechanic* 201/500 with `openai.APITimeoutError` and never reaches *construction worker*, and `LLMs_timeline/reprompt_qwen_qwen3-4b.log` records only *car mechanic* and *construction worker*. Both rewriters' batches are complete for every prompt.
 

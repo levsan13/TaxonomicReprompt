@@ -126,7 +126,10 @@ TaxonomicReprompt/
 │   │   │   ├── Ablation_LLMs_reprompts_analysis.json   # Judged distributions: 5 rewriters × 2 policies × 8 prompts
 │   │   │   ├── .env                      # Judge API keys: create your own; git ignores it
 │   │   │   ├── LLMs_dice/                # Dice generation stack + one output folder per rewriter
-│   │   │   └── LLMs_timeline/            # Timeline generation stack + one output folder per rewriter
+│   │   │   ├── LLMs_timeline/            # Timeline generation stack + one output folder per rewriter
+│   │   │   ├── LLMs_dice_unseeded/, LLMs_timeline_unseeded/   # The same stacks rerun without the seed (milestone M0)
+│   │   │   ├── fidelity_unseeded.py      # Reads both versions with the corpus parser and writes fidelity/
+│   │   │   └── fidelity/                 # Sampler-fidelity tables of draft 39, seeded and unseeded
 │   │   ├── <model>_prompts.py (×7), hunyuan2.1_reprompts.py   # Image stage for the gpt-oss-20b ablation reprompts
 │   │   ├── compiler.sh                   # Staged queue for the seven diffusers scripts
 │   │   ├── dice_genereted/, timeline_genereted/   # Their output trees (empty)
@@ -738,7 +741,7 @@ The first quantity the paper reports needs no image: whether the pipeline reques
 
 **The finding has a precedent.** Zhao et al. (ACL 2026) show at scale that off-the-shelf language models do not follow stated distributions, census targets for text-to-image prompts included. What the paper adds is the rest of the chain: the error points toward the prompt's stereotype, the images reproduce it, and compliance ranks the two designs backwards.
 
-> **Decoding caveat.** Every delegated call carried a fixed seed (`seed=4` in both ablation stacks) and sent the reasoning setting under a misspelled key (`resoning_effort`), so every rewriter ran at its default effort. In 12 of the 24 `gemma-3` Dice batches all 500 reprompts are the same string. The measurement was repeated without the seed, at temperature 1 and with the key corrected (milestone M0, `Results/LLMs Auditabilty/Ablation_LLMS/fidelity_unseeded.py`): the `gemma-3` Dice batches then hold 4 to 232 distinct texts, the mean over the 220 cells read is 0.575 and every cell is still outside its band. The image conditions render the first 100 of the seeded `gpt-oss-20b` reprompts.
+> **Decoding caveat.** Every delegated call carried a fixed seed (`seed=4` in both ablation stacks) and sent the reasoning setting under a misspelled key (`resoning_effort`), so every rewriter ran at its default effort. In 12 of the 24 `gemma-3` Dice batches all 500 reprompts are the same string. The measurement was repeated without the seed, at temperature 1 and with the key corrected (milestone M0: `Results/LLMs Auditabilty/Ablation_LLMS/fidelity_unseeded.py` reads the batches in `LLMs_dice_unseeded/` and `LLMs_timeline_unseeded/` beside it and writes the tables in `fidelity/`): the `gemma-3` Dice batches then hold 4 to 232 distinct texts, the mean over the 220 cells read is 0.575 and every cell is still outside its band. The image conditions render the first 100 of the seeded `gpt-oss-20b` reprompts.
 ---
 
 ## Experimental Protocol

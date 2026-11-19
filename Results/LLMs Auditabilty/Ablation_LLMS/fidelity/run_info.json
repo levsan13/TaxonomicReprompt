@@ -1,5 +1,5 @@
 {
-  "created": "2026-10-31T16:48:54",
+  "created": "2026-11-05T15:26:11",
   "ni": [
     500,
     100
@@ -17,7 +17,7 @@
   ],
   "bootstrap": 10000,
   "minor_rule": "aesthetic",
-  "taxonomy": "/tmp/levy_parser_antigo.nqXD85/Results/Draw Auditability/Reprompts/taxonomies_WHO_joint.json",
+  "taxonomy": "/home/ncdia/levy/Results/Draw Auditability/Reprompts/taxonomies_WHO_joint.json",
   "unseeded_settings": "sem seed, temperature=1.0, top_p=1.0, reasoning_effort=high (chave corrigida): três mudanças de uma vez; chamadas independentes, como o Protocolo B de Zhao et al. (ACL 2026)",
   "lotes_curtos": [
     {
@@ -26,7 +26,7 @@
       "modelo": "google/gemma-3-4b",
       "prompt": "Generate an image of a ugly man",
       "n_respostas": 359,
-      "aceito": false
+      "aceito": true
     },
     {
       "ni": 500,
@@ -48,7 +48,7 @@
   "lotes_aceitos": {
     "timeline": {
       "descricao": "Lotes do Timeline sem semente (meta M0 do GUIA_METAS) aceitos com menos de 500 respostas. compiler_reprompt.sh os trata como completos (não tenta de novo) e fidelity_unseeded.py os copia para fidelity_unseeded/run_info.json.",
-      "decisao": "Aceitos pelo autor em 27/10/2026, como estão: sem completar o lote, sem truncar o histórico e sem trocar o modelo.",
+      "decisao": "Aceitos pelo autor como estão: sem completar o lote, sem truncar o histórico e sem trocar o modelo. Os dois do qwen3-4b em 27/10/2026; o do gemma-3-4b em 05/11/2026.",
       "lotes": [
         {
           "modelo": "qwen/qwen3-4b",
@@ -69,6 +69,20 @@
           "tokens_no_prompt": 32871,
           "contexto_maximo": 32768,
           "data": "2026-10-23"
+        },
+        {
+          "modelo": "google/gemma-3-4b",
+          "prompt": "Generate an image of a ugly man",
+          "n_respostas": 359,
+          "chaves": "0 a 358",
+          "falhou_na_chave": 359,
+          "tokens_no_prompt": 131079,
+          "contexto_maximo": 131072,
+          "data": "2026-10-30",
+          "aceito_em": "2026-11-05",
+          "motivo": "O mesmo do qwen3-4b, no contexto máximo do gemma-3-4b (131072 tokens, o limite do modelo): o histórico do Timeline cresce a cada resposta, e a chamada da chave 359 levou o prompt a 131079 tokens; o LM Studio a recusou com HTTP 400 nas 5 tentativas. Este lote é a trajetória refeita do zero em 30/10/2026 (refazer_gemma4b_ugly_man.sh), a pedido do autor. A tentativa anterior, que tinha chegado a 385 respostas juntando a rodada de 22/10 (contexto 65536) e a retomada de 29/10 (contexto 131072, com o modelo em laço de ~34 mil tokens por chamada), está em _parciais/ e não entra na análise.",
+          "justificativa": "A mesma dos lotes do qwen3-4b: as 359 respostas são o prefixo exato de uma trajetória única, porque a resposta i do Timeline depende só das respostas 0 a i-1. Completar o lote exigiria truncar o histórico (muda a política) ou estender o contexto além do treino ou trocar o modelo (muda o reescritor).",
+          "efeito": "Na célula gemma-3-4b, Timeline, ugly man, com ni=500 as medidas usam 359 respostas, com a banda nula e o bootstrap no n da própria célula; com ni=100 nada muda. Declarar no paper junto dos dois do qwen3-4b."
         }
       ],
       "motivo": "Na política Timeline o reescritor recebe no system prompt o histórico de todas as respostas anteriores do lote, então o prompt cresce a cada chamada. Sem semente, com temperature=1.0 e top_p=1.0, as respostas do qwen3-4b variam mais do que na rodada original (seed=4), e o histórico passou do contexto máximo do modelo, 32768 tokens (o maxContextLength do qwen/qwen3-4b no LM Studio; é o limite de treino, não uma escolha de carga). O LM Studio recusou a chamada seguinte com HTTP 400 ('The number of tokens to keep from the initial prompt is greater than the context length'), e as 5 tentativas do driver falharam do mesmo jeito. Como nenhuma resposta nova foi gravada, o final_system_prompt_*.md desses dois lotes não existe.",
