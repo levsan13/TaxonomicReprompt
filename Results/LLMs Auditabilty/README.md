@@ -122,7 +122,7 @@ Ablation_LLMS/LLMs_<method>/            GENERATION (GPU host, local LM Studio en
 
 ## Sampler fidelity under delegation
 
-`JSD(P_inj ‖ T)` over the judged ablation reprompts — five rewriters, both policies, all eight prompts and all four dimensions, 500 reprompts per cell. These are the figures reported in Table *tab:sampler* of draft 38 (`Paper Files/paper_corrigido38_fontes/paper_corrigido38.tex`), unchanged since draft 31:
+`JSD(P_inj ‖ T)` over the judged ablation reprompts — five rewriters, both policies, all eight prompts and all four dimensions, 500 reprompts per cell. These are the figures reported in Table *tab:sampler* of the paper (draft 39, the arXiv version), unchanged since draft 31:
 
 | Rewriter | JSD Dice | JSD Timeline | Point mass, Dice | Point mass, Timeline |
 |---|---|---|---|---|

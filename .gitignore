@@ -24,3 +24,8 @@ __pycache__/
 # Logs that a run of the queues writes
 Results/progresso.txt
 Results/compiler_*.log
+
+# Manuscript drafts, paper figures and the conference deck stay outside this repository
+/Paper Files/
+/Figs paper/
+/slides/

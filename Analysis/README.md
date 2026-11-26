@@ -1,6 +1,6 @@
 # Analysis — from the generated images to the tables and figures
 
-Three scripts take the corpus from images to the quantities of Sec. V of the paper (written against draft 34; the rules are unchanged through draft 38, in `Paper Files/`); `run_analysis.sh` runs them in order, `check_duplicates.py` checks one of their thresholds on real images, and `test_analysis.py` tests them:
+Three scripts take the corpus from images to the quantities of Sec. V of the paper (written against draft 34; the rules are unchanged through draft 39, the arXiv version); `run_analysis.sh` runs them in order, `check_duplicates.py` checks one of their thresholds on real images, and `test_analysis.py` tests them:
 
 ```
 Results/<arm>/…/<i>.png ──► analyze_faces.py ──► output/extraction/deepface.csv
@@ -17,7 +17,7 @@ Results/<arm>/…/<i>.png ──► analyze_faces.py ──► output/extraction
 >
 > Over the 38,400 images, DeepFace read 36,146 faces and found none in 2,254; the VLM returned 37,674 records, 698 images with no face and 28 rejected answers, which the tables leave out of every denominator (`--retry-invalid` asks for them again). Both instruments flag the Z-Image-Turbo cells of conditions 1–3 as copies of one or a few pictures; no HunyuanImage-2.1 cell is flagged, and none of its images of conditions 5–6 predates the conditional corpus (`stale_draw_images` 0).
 >
-> The outputs are on the host (`/home/ncdia/levy/Analysis/output/`). The copy here, brought back on 20 October, is ignored by git (`output/.gitignore`); its tables are the final ones (`run_info.json`, 09:10). The deck (`slides/slides.tex`, slides 8 to 12, the figures drawn by `slides/figures/make_fig_*.py` from `output/tables/`) shows these final tables since 20 October: DeepFace on the eight architectures, the VLM in the notes.
+> The outputs are on the host (`/home/ncdia/levy/Analysis/output/`). The copy here, brought back on 20 October, is ignored by git (`output/.gitignore`); its tables are the final ones (`run_info.json`, 09:10). The conference deck, kept outside this repository, shows these final tables since 20 October: DeepFace on the eight architectures, the VLM in the notes.
 >
 > **The VLM ran with reasoning at `xhigh`**, as `vlm.meta.json` records and as was confirmed on the host on 20 October. The `SauronEye/sauron_eye.py` in this repository sends that level only inside `chat_template_kwargs`, which LM Studio ignores (see *VLM side* below): compare it with the host's copy, and bring that one back if they differ, so that the repository reproduces the run.
 >
