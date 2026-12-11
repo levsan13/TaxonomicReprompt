@@ -1125,18 +1125,15 @@ print(f"Generation time: {time.time() - start:.2f}s")
 
 ## 📄 License
 
-This project is released under the **Academic Research License**.
-
-> ⚠️ **No `LICENSE` file is checked into the repository**, at the root or here, so these terms are
-> documentation rather than a grant. Add one before publication, or confirm the intended terms with
-> the repository owner before reuse.
+The code is licensed under the **PolyForm Noncommercial License 1.0.0** (`LICENSE` at the
+repository root), and the taxonomies, annotations, results and figures under **CC BY-NC 4.0**
+(`LICENSE-DATA`). Both allow research, teaching and other noncommercial use.
 
 ### Terms
-- ✅ Use for research and academic purposes
-- ✅ Modify and distribute for research
-- ❌ Commercial use without permission
-- ❌ Remove attribution
-- ⚠️ Cite the paper in publications
+- ✅ Use, modify and share for research, teaching and other noncommercial purposes
+- ❌ Commercial use: licenses are granted jointly by the Universidade Federal do Ceará (UFC) and the
+  Instituto Kunumi, which co-own the work; contact the project coordinator, Carlos Caminha (UFC)
+- ⚠️ Keep the required notice and credit the authors; cite the paper in publications
 
 ### Citation in Publications
 When using this platform in your research, please cite:

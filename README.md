@@ -858,7 +858,11 @@ Local rewriters mean no prompt leaves the machine and no external API cost or la
 
 ## License
 
-No `LICENSE` file is checked into the repository. The application README (`TaxonomicReprompt/README.md`) describes an **Academic Research License** (research/academic use and modification permitted; commercial use requires permission; attribution and citation required). Confirm the intended license with the repository owner before reuse, and add a `LICENSE` file to make the terms binding.
+The software in this repository (source code and scripts) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Everything else (the taxonomies, the per-image annotations in `data/`, the corpora, draw histories, tables and logs under `Results/` and `_analysis/`, the figures and the documentation) is licensed under [CC BY-NC 4.0](LICENSE-DATA). Both allow research, teaching and other noncommercial use; the data license also requires attribution. Commercial use is not permitted.
+
+The work was developed in the Kunumi Lab UFC project, a partnership between the Universidade Federal do Ceará (UFC) and the Instituto Kunumi, which co-own it. Commercial licenses are granted jointly by the two partners; contact the project coordinator, Carlos Caminha (UFC).
+
+Third-party models and datasets keep their own licenses and are not redistributed here. The VisualBMI dataset that trains the body-shape classifier is downloaded from Kaggle; see `Body Classifier/README.md`.
 
 ---
 

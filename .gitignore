@@ -29,3 +29,12 @@ Results/compiler_*.log
 /Paper Files/
 /Figs paper/
 /slides/
+
+# VisualBMI: the annotations link Reddit posts to body measurements, so they are rebuilt
+# from the Kaggle download (Body Classifier/build_visual_bmi_annotations.py), never committed
+Body Classifier/data/visual_bmi_annotations.csv
+Body Classifier/data/new_visual_bmi.csv
+Body Classifier/data/visual_bmi/
+
+# A stray plot that a run writes at the root
+/output.png
