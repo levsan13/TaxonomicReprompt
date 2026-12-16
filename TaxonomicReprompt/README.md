@@ -941,27 +941,23 @@ def handle_chat(
 
 ## 📚 Paper Reference
 
-**TaxonomicReprompt: Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting**
+Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo and Carlos Caminha.
+*Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic
+Taxonomy-Guided Reprompting*. Preprint, 2026.
 
-The paper was submitted to ICMLA 2026 and not accepted. A revised version is being prepared
-for arXiv; the citation below will point to it once it is posted.
-
-This is the title from draft 38 on. Earlier drafts and the deck carry the earlier one,
-*Auditably Mitigating Representational Bias in Text-to-Image Diffusion Models through
-Taxonomy-Guided Reprompting*.
-
-The manuscript, its numbered drafts and the conference deck are kept outside this repository.
-Since 18 November 2026 the source of draft 39, the arXiv version, lives in a separate repository
-that Overleaf syncs. The rendered figures are in `figures/`, with PNG previews
-for the READMEs in `figures/readme/`.
+The paper has been submitted to arXiv. Its identifier and link will be added here once it is
+announced. Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in
+Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*. The LaTeX source of the
+manuscript is not in this repository; its figures are in `figures/` at the repository root.
 
 ### Citation (BibTeX)
 ```bibtex
 @misc{taxonomicreprompt2026,
-    title={Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
-    author={Nobre dos Santos, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
-    year={2026},
-    note={Preprint, arXiv identifier to be added once posted}
+  title  = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
+  author = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year   = {2026},
+  note   = {Preprint submitted to arXiv},
+  url    = {https://github.com/levsan13/TaxonomicReprompt}
 }
 ```
 
@@ -1136,10 +1132,8 @@ repository root), and the taxonomies, annotations, results and figures under **C
 - ⚠️ Keep the required notice and credit the authors; cite the paper in publications
 
 ### Citation in Publications
-When using this platform in your research, please cite:
-
-> "Mitigating Representational Bias in Text-to-Image Diffusion Models through
-> Deterministic Taxonomy-Guided Reprompting" (preprint, 2026)
+When using this platform in your research, please cite the paper; the BibTeX entry is under
+*Paper Reference* above.
 
 ---
 

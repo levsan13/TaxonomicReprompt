@@ -800,7 +800,7 @@ Draft 39, the arXiv version, has no `\needs` marker left. The table keeps the st
 | Close the 9–12 age gap in the taxonomy | Open; the brackets leave two gaps, at two years and from nine to twelve (see *1d. Joint Taxonomy*) |
 | Regenerate the in-code conditions (5–6) under the joint taxonomy | Done for the seven diffusers models: the stored corpus is the conditional draw since 30 September 2026, and every image of conditions 5–6 is newer, HunyuanImage-2.1's included (final tables of 20 October; see *Draw-Based Reprompt Auditability*) |
 | Screen the images before the repository is published, and decide what happens to the up to 864 images rendered from delegated requests that pair an aesthetic prompt with a sub-adult bracket | Done for the repository: since 19 November 2026 no generated image is in git, and the earlier history is kept privately. The up to 864 images rendered from those requests stay out of every figure and release |
-| Make the repository public; the paper links it | Ready: the history restarts on 19 November 2026 without credentials or generated images; it goes public before the arXiv posting |
+| Make the repository public; the paper links it | Done: public since 15 December 2026, with a history that starts on 19 November 2026 and holds no credentials or generated images |
 | CLIPScore or FID | Not computed |
 
 ---
@@ -879,12 +879,24 @@ This framework is designed for research and bias mitigation purposes. While it r
 
 ## Paper Reference
 
-The paper was submitted to ICMLA 2026 and not accepted. A revised version (draft 39) is being prepared for arXiv; until it is posted, there is no published version to cite. See `TaxonomicReprompt/README.md` for the citation.
+Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo and Carlos Caminha. *Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting*. Preprint, 2026.
 
-The current title, from draft 38 on, is *Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting*. Drafts up to 37 and the deck carried the earlier one, *Auditably Mitigating Representational Bias in Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*.
+The paper has been submitted to arXiv. Its identifier and link will be added here once it is announced.
 
-The source of the current manuscript, draft 39, lives in a separate repository that Overleaf syncs. The drafts, a six-page version and the conference deck are kept outside this repository, and so is the follow-up paper, *Hidden Samplers*.
+If you use the code, the taxonomies or the annotations in this repository, please cite the paper:
+
+```bibtex
+@misc{taxonomicreprompt2026,
+  title  = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
+  author = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year   = {2026},
+  note   = {Preprint submitted to arXiv},
+  url    = {https://github.com/levsan13/TaxonomicReprompt}
+}
+```
+
+**About the drafts.** This README refers to versions of the manuscript by draft number. Draft 39 is the version submitted to arXiv. Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*. The LaTeX source of the manuscript is not in this repository.
 
 ---
 
-**Last Updated:** 26 November 2026
+**Last Updated:** 15 December 2026
