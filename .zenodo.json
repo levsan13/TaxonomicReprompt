@@ -1,0 +1,35 @@
+{
+  "upload_type": "software",
+  "title": "TaxonomicReprompt: deterministic taxonomy-guided reprompting for text-to-image diffusion models",
+  "description": "<p>Code, taxonomies, corpora and per-image annotations of the paper \"Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting\" (arXiv:2612.25664). A seeded draw in code fills the demographic traits that a prompt leaves open from an editable taxonomy file. The repository also holds the delegated variant, the audit of 38,400 images from eight generators, the TaxonomicReprompt platform and the SauronEye vision-language reader.</p>",
+  "creators": [
+    {
+      "name": "Nobre dos Santos, Sergio Levy",
+      "affiliation": "Universidade Federal do Ceará"
+    },
+    {
+      "name": "Melo, Hygor Piaget Monteiro",
+      "affiliation": "Universidade de Fortaleza"
+    },
+    {
+      "name": "Caminha, Carlos",
+      "affiliation": "Universidade Federal do Ceará"
+    }
+  ],
+  "keywords": [
+    "text-to-image generation",
+    "prompt rewriting",
+    "representational bias",
+    "fairness auditing"
+  ],
+  "access_right": "open",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2612.25664",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "The software is licensed under the PolyForm Noncommercial License 1.0.0 (file LICENSE). Everything that is not software, such as the taxonomies, the annotations and the corpora, is licensed under CC BY-NC 4.0 (file LICENSE-DATA). Copyright 2026 Universidade Federal do Ceará (UFC) and Instituto Kunumi."
+}
