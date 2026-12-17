@@ -2,7 +2,8 @@
 
 **Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting**
 
-[![License: Academic Research](https://img.shields.io/badge/License-Academic%20Research-blue.svg)](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.25664-b31b1b.svg)](https://arxiv.org/abs/2612.25664)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)](../LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-brightgreen.svg)](https://www.python.org/)
 
 ## 📋 Table of Contents
@@ -943,21 +944,24 @@ def handle_chat(
 
 Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo and Carlos Caminha.
 *Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic
-Taxonomy-Guided Reprompting*. Preprint, 2026.
+Taxonomy-Guided Reprompting*. arXiv:2612.25664 [cs.CV], 2026.
+[https://arxiv.org/abs/2612.25664](https://arxiv.org/abs/2612.25664)
 
-The paper has been submitted to arXiv. Its identifier and link will be added here once it is
-announced. Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in
+Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in
 Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*. The LaTeX source of the
 manuscript is not in this repository; its figures are in `figures/` at the repository root.
 
 ### Citation (BibTeX)
 ```bibtex
 @misc{taxonomicreprompt2026,
-  title  = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
-  author = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
-  year   = {2026},
-  note   = {Preprint submitted to arXiv},
-  url    = {https://github.com/levsan13/TaxonomicReprompt}
+  title         = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
+  author        = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year          = {2026},
+  eprint        = {2612.25664},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.25664},
+  url           = {https://arxiv.org/abs/2612.25664}
 }
 ```
 

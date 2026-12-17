@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, the taxonomies or the annotations, please cite the paper below."
+title: "TaxonomicReprompt: deterministic taxonomy-guided reprompting for text-to-image diffusion models"
+type: software
+authors:
+  - family-names: "Nobre dos Santos"
+    given-names: "Sergio Levy"
+    affiliation: "Universidade Federal do Ceará"
+  - family-names: "Melo"
+    given-names: "Hygor Piaget Monteiro"
+    affiliation: "Universidade de Fortaleza"
+  - family-names: "Caminha"
+    given-names: "Carlos"
+    affiliation: "Universidade Federal do Ceará"
+repository-code: "https://github.com/levsan13/TaxonomicReprompt"
+url: "https://arxiv.org/abs/2612.25664"
+abstract: >-
+  Code, taxonomies, corpora and per-image annotations of the paper
+  "Mitigating Representational Bias in Text-to-Image Diffusion Models
+  through Deterministic Taxonomy-Guided Reprompting". A seeded draw in
+  code fills the demographic traits that a prompt leaves open from an
+  editable taxonomy file. The repository also holds the delegated
+  variant, the audit of 38,400 images from eight generators, the
+  TaxonomicReprompt platform and the SauronEye vision-language reader.
+keywords:
+  - text-to-image generation
+  - prompt rewriting
+  - representational bias
+  - fairness auditing
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-4.0
+preferred-citation:
+  type: article
+  title: "Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting"
+  authors:
+    - family-names: "Nobre dos Santos"
+      given-names: "Sergio Levy"
+      affiliation: "Universidade Federal do Ceará"
+    - family-names: "Melo"
+      given-names: "Hygor Piaget Monteiro"
+      affiliation: "Universidade de Fortaleza"
+    - family-names: "Caminha"
+      given-names: "Carlos"
+      affiliation: "Universidade Federal do Ceará"
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2612.25664"
+    - type: other
+      value: "arXiv:2612.25664"
+  doi: "10.48550/arXiv.2612.25664"
+  url: "https://arxiv.org/abs/2612.25664"

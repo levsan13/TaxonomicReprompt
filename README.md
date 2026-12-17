@@ -1,5 +1,7 @@
 # TaxonomicReprompt: Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.25664-b31b1b.svg)](https://arxiv.org/abs/2612.25664)
+
 > Text-to-image diffusion models can have their demographic bias mitigated at the input. TaxonomicReprompt is a prompt-enhancement layer placed in front of the generator: a deterministic, seeded draw from a statistical taxonomy fills the traits a prompt leaves open, with no access to weights, no retraining and no hardware beyond the generator's own.
 
 ---
@@ -879,24 +881,25 @@ This framework is designed for research and bias mitigation purposes. While it r
 
 ## Paper Reference
 
-Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo and Carlos Caminha. *Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting*. Preprint, 2026.
-
-The paper has been submitted to arXiv. Its identifier and link will be added here once it is announced.
+Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo and Carlos Caminha. *Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting*. arXiv:2612.25664 [cs.CV], 2026. [https://arxiv.org/abs/2612.25664](https://arxiv.org/abs/2612.25664)
 
 If you use the code, the taxonomies or the annotations in this repository, please cite the paper:
 
 ```bibtex
 @misc{taxonomicreprompt2026,
-  title  = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
-  author = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
-  year   = {2026},
-  note   = {Preprint submitted to arXiv},
-  url    = {https://github.com/levsan13/TaxonomicReprompt}
+  title         = {Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting},
+  author        = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year          = {2026},
+  eprint        = {2612.25664},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2612.25664},
+  url           = {https://arxiv.org/abs/2612.25664}
 }
 ```
 
-**About the drafts.** This README refers to versions of the manuscript by draft number. Draft 39 is the version submitted to arXiv. Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*. The LaTeX source of the manuscript is not in this repository.
+**About the drafts.** This README refers to versions of the manuscript by draft number. Draft 39 is the arXiv version (v1, 16 December 2026). Drafts up to 37 had an earlier title, *Auditably Mitigating Representational Bias in Text-to-Image Diffusion Models through Taxonomy-Guided Reprompting*. The LaTeX source of the manuscript is not in this repository.
 
 ---
 
-**Last Updated:** 15 December 2026
+**Last Updated:** 17 December 2026
