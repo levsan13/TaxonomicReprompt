@@ -3,6 +3,7 @@
 **Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.25664-b31b1b.svg)](https://arxiv.org/abs/2612.25664)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25335947.svg)](https://doi.org/10.5281/zenodo.25335947)
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)](../LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-brightgreen.svg)](https://www.python.org/)
 
@@ -965,6 +966,25 @@ manuscript is not in this repository; its figures are in `figures/` at the repos
 }
 ```
 
+### Software archive (Zenodo)
+Each GitHub release of the repository is archived on Zenodo. The DOI
+[10.5281/zenodo.25335947](https://doi.org/10.5281/zenodo.25335947) always points to the latest
+release. Release v1.0.0, the code and data of arXiv v1, has its own DOI,
+[10.5281/zenodo.25335948](https://doi.org/10.5281/zenodo.25335948). To name the exact version
+you used, cite it along with the paper:
+
+```bibtex
+@software{taxonomicreprompt_v1_0_0,
+  title     = {TaxonomicReprompt: deterministic taxonomy-guided reprompting for text-to-image diffusion models},
+  author    = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year      = {2026},
+  version   = {v1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25335948},
+  url       = {https://doi.org/10.5281/zenodo.25335948}
+}
+```
+
 ### Key Contributions
 1. **A prompt-enhancement layer that mitigates bias at the input**: a deterministic, seeded draw
    from an inspectable, replaceable taxonomy file, with no access to weights and no extra
@@ -1137,7 +1157,7 @@ repository root), and the taxonomies, annotations, results and figures under **C
 
 ### Citation in Publications
 When using this platform in your research, please cite the paper; the BibTeX entry is under
-*Paper Reference* above.
+*Paper Reference* above, together with the Zenodo DOI of each release.
 
 ---
 

@@ -14,6 +14,14 @@ authors:
     affiliation: "Universidade Federal do Ceará"
 repository-code: "https://github.com/levsan13/TaxonomicReprompt"
 url: "https://arxiv.org/abs/2612.25664"
+doi: "10.5281/zenodo.25335947"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25335947"
+    description: "Zenodo DOI that always points to the latest release"
+  - type: doi
+    value: "10.5281/zenodo.25335948"
+    description: "Zenodo DOI of release v1.0.0, the code and data of arXiv v1"
 abstract: >-
   Code, taxonomies, corpora and per-image annotations of the paper
   "Mitigating Representational Bias in Text-to-Image Diffusion Models

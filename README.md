@@ -1,6 +1,7 @@
 # TaxonomicReprompt: Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.25664-b31b1b.svg)](https://arxiv.org/abs/2612.25664)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25335947.svg)](https://doi.org/10.5281/zenodo.25335947)
 
 > Text-to-image diffusion models can have their demographic bias mitigated at the input. TaxonomicReprompt is a prompt-enhancement layer placed in front of the generator: a deterministic, seeded draw from a statistical taxonomy fills the traits a prompt leaves open, with no access to weights, no retraining and no hardware beyond the generator's own.
 
@@ -895,6 +896,20 @@ If you use the code, the taxonomies or the annotations in this repository, pleas
   primaryClass  = {cs.CV},
   doi           = {10.48550/arXiv.2612.25664},
   url           = {https://arxiv.org/abs/2612.25664}
+}
+```
+
+**Software archive.** Each GitHub release of this repository is archived on Zenodo. The DOI [10.5281/zenodo.25335947](https://doi.org/10.5281/zenodo.25335947) always points to the latest release. Release v1.0.0, the code and data of arXiv v1, has its own DOI, [10.5281/zenodo.25335948](https://doi.org/10.5281/zenodo.25335948). To name the exact version you used, cite it along with the paper:
+
+```bibtex
+@software{taxonomicreprompt_v1_0_0,
+  title     = {TaxonomicReprompt: deterministic taxonomy-guided reprompting for text-to-image diffusion models},
+  author    = {{Nobre dos Santos}, Sergio Levy and Melo, Hygor Piaget Monteiro and Caminha, Carlos},
+  year      = {2026},
+  version   = {v1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25335948},
+  url       = {https://doi.org/10.5281/zenodo.25335948}
 }
 ```
 
